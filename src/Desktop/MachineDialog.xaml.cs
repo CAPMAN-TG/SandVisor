@@ -17,20 +17,20 @@ public partial class MachineDialog : Window {
     public bool InstallLab=>original==null && SourceChoice.SelectedIndex==0;
     private Graphics Adapter=>(Graphics)GraphicsInput.SelectedIndex;
     private int Video=>VideoInput.SelectedValue is int n?n:128;
-    public MachineDialog(Library lib,Machine? machine){
+    public MachineDialog(Library lib,Machine? machine,Settings? initial=null){
         original=machine;library=lib;
         InitializeComponent();
         Height=Math.Min(Height,SystemParameters.WorkArea.Height-36);
         Width=Math.Min(Width,SystemParameters.WorkArea.Width-24);
-        bool lab=machine?.Lab??File.Exists(lib.InstallMedia);
-        var s=machine?.Settings??(lab?Small:Settings.Profile(false));
+        bool lab=machine?.Lab??(initial==null && File.Exists(lib.InstallMedia));
+        var s=machine?.Settings??initial??(lab?Small:Settings.Profile(false));
         if(machine!=null){
             Title=Heading.Text="Machine settings";SaveBtn.Content="Save changes";
             SourceChoice.IsEnabled=false;
             StorageHint.Text=$"Current disk is {s.DiskGiB} GiB. Expanding it saves a snapshot first. Partitions stay the same size.";
         }
         HostInfo.Text=$"{cpus} logical processors  ·  {Host.TotalRam/1024.0:N1} GiB usable RAM  ·  WHPX {(Host.WHpx?"available":"unavailable")}";
-        NameInput.Text=machine?.Name??(lab?"Alpine Linux":"Linux");
+        NameInput.Text=machine?.Name??(initial?.Iso is string iso?Path.GetFileNameWithoutExtension(iso):lab?"Alpine Linux":"Linux");
         SourceChoice.SelectedIndex=lab?0:1;
         CpuInput.ItemsSource=Enumerable.Range(1,cpus).ToArray();
         Preset.SelectedIndex=machine!=null?0:lab?1:2;

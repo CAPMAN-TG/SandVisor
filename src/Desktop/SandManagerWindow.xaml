@@ -1,0 +1,71 @@
+<Window x:Class="SandVisor.Desktop.SandManagerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SandManager · SandVisor" Width="1040" Height="790" MinWidth="760" MinHeight="580"
+        WindowStartupLocation="CenterOwner" Style="{StaticResource {x:Type Window}}">
+    <Grid Background="{StaticResource Paper}">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <Border Background="{StaticResource Rail}" Padding="25,21">
+            <Grid>
+                <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Border Width="34" Height="34" CornerRadius="9" Background="#27415A" Margin="0,0,11,0">
+                            <TextBlock Text="S" Foreground="{StaticResource Mint}" FontSize="21" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="SandManager" Foreground="White" FontSize="22" FontWeight="SemiBold"/>
+                            <TextBlock Text="Linux library · verified downloads · ready-to-boot VMs" Foreground="#AFC0D1" FontSize="12" Margin="0,2,0,0"/>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <CheckBox x:Name="BootAfterCreationCheck" Content="Boot after creation" IsChecked="True" Foreground="White" VerticalAlignment="Center" Margin="0,0,13,0"/>
+                    <Button x:Name="DownloadsButton" Content="Downloads" Click="ToggleDownloads" Margin="0,0,9,0" ToolTip="View download progress and controls"/>
+                    <Button x:Name="StorageButton" Content="ISO location" Click="ChangeStorage" Margin="0,0,9,0"/>
+                    <Button x:Name="ImportButton" Content="Import ISO" Click="ImportIso" Margin="0,0,9,0"/>
+                    <Button x:Name="RefreshButton" Content="Refresh catalog" Click="RefreshCatalog" Background="{StaticResource Mint}" BorderBrush="{StaticResource Mint}" Foreground="#0C2B36"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <ScrollViewer x:Name="ContentScroll" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Margin="26,22,26,25">
+            <StackPanel x:Name="CatalogPanel">
+                <TextBlock x:Name="StorageText" Style="{StaticResource Subtle}" Margin="0,0,0,15"/>
+                <Border Style="{StaticResource Card}" Padding="15" Margin="0,0,0,20">
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="2*"/><ColumnDefinition Width="1.15*"/><ColumnDefinition Width="1.15*"/><ColumnDefinition Width="1.2*"/></Grid.ColumnDefinitions>
+                        <TextBox x:Name="SearchBox" Grid.Column="0" MinHeight="38" VerticalContentAlignment="Center" Padding="11,0" ToolTip="Search distribution, version or desktop" TextChanged="FilterChanged"/>
+                        <ComboBox x:Name="DesktopFilter" Grid.Column="1" Margin="9,0,0,0" SelectionChanged="FilterSelectionChanged"/>
+                        <ComboBox x:Name="StatusFilter" Grid.Column="2" Margin="9,0,0,0" SelectionChanged="FilterSelectionChanged"/>
+                        <ComboBox x:Name="MemoryFilter" Grid.Column="3" Margin="9,0,0,0" SelectionChanged="FilterSelectionChanged"/>
+                    </Grid>
+                </Border>
+                <DockPanel Margin="0,0,0,11">
+                    <TextBlock x:Name="ConfirmedCount" DockPanel.Dock="Right" Style="{StaticResource Subtle}" VerticalAlignment="Center"/>
+                    <TextBlock Text="Distributions with confirmed tests" Style="{StaticResource Section}"/>
+                </DockPanel>
+                <ItemsControl x:Name="ConfirmedItems"/>
+                <DockPanel Margin="0,20,0,11">
+                    <TextBlock x:Name="UnconfirmedCount" DockPanel.Dock="Right" Style="{StaticResource Subtle}" VerticalAlignment="Center"/>
+                    <TextBlock Text="Not yet confirmed" Style="{StaticResource Section}"/>
+                </DockPanel>
+                <TextBlock Text="New releases and incomplete tests stay unconfirmed until that exact version and desktop reach a live desktop." Style="{StaticResource Subtle}" Margin="0,0,0,10"/>
+                <ItemsControl x:Name="UnconfirmedItems"/>
+            </StackPanel>
+            <StackPanel x:Name="DownloadsPanel" Visibility="Collapsed">
+                <DockPanel Margin="0,0,0,11">
+                    <TextBlock x:Name="QueueCount" DockPanel.Dock="Right" Style="{StaticResource Subtle}" VerticalAlignment="Center"/>
+                    <TextBlock Text="Download queue and ISO library" Style="{StaticResource Section}"/>
+                </DockPanel>
+                <TextBlock Text="Pause and Stop keep the partial file. Resume continues where supported; some mirrors require a restart." Style="{StaticResource Subtle}" Margin="0,0,0,16" TextWrapping="Wrap"/>
+                <ItemsControl x:Name="DownloadItems"/>
+                <TextBlock x:Name="EmptyDownloads" Text="No ISO downloads yet. Download a catalog image or import an ISO you already own." Style="{StaticResource Subtle}" Margin="0,4,0,0"/>
+            </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+        <Border Grid.Row="2" Background="#E9EEF3" Padding="25,9">
+            <TextBlock x:Name="StatusText" Text="Catalog metadata is cached locally. ISO data downloads only when requested." Foreground="{StaticResource Sub}" FontSize="12" TextTrimming="CharacterEllipsis"/>
+        </Border>
+    </Grid>
+</Window>

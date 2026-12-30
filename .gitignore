@@ -5,6 +5,11 @@ dist/
 *.zip
 runtime/
 media/*.iso
+media/isos/
+sandmanager-catalog-cache.json
+sandmanager-compatibility.json
+sandmanager-downloads.json
+evidence/windows-20261230-19*/
 machines/
 recycle/
 out/

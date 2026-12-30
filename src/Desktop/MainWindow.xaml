@@ -70,9 +70,14 @@
                         </DataTemplate>
                     </ListBox.ItemTemplate>
                 </ListBox>
-                <Button Grid.Row="4" x:Name="TrashBtn" Click="ShowDeleted" Style="{StaticResource Slab}" Margin="0,8,0,14">
-                    <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icon}" Text="&#xE74D;" FontSize="15"/><TextBlock x:Name="TrashLabel" Text="Recently deleted" Margin="10,0,0,0" FontSize="13"/></StackPanel>
-                </Button>
+                <StackPanel Grid.Row="4" Margin="0,8,0,14">
+                    <Button x:Name="SandManagerBtn" Click="OpenSandManager" Style="{StaticResource Slab}" Margin="0,0,0,6" HorizontalContentAlignment="Left" AutomationProperties.Name="Open SandManager">
+                        <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icon}" Text="&#xE753;" Foreground="{StaticResource Mint}" FontSize="15"/><TextBlock Text="SandManager" Margin="10,0,0,0" FontSize="13"/></StackPanel>
+                    </Button>
+                    <Button x:Name="TrashBtn" Click="ShowDeleted" Style="{StaticResource Slab}">
+                        <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icon}" Text="&#xE74D;" FontSize="15"/><TextBlock x:Name="TrashLabel" Text="Recently deleted" Margin="10,0,0,0" FontSize="13"/></StackPanel>
+                    </Button>
+                </StackPanel>
                 <Border Grid.Row="5" BorderBrush="#2B3D57" BorderThickness="0,1,0,0" Padding="10,17,10,6">
                     <StackPanel>
                         <TextBlock FontWeight="SemiBold" FontSize="11" Foreground="#9AAFC9" Text="THIS PC"/>

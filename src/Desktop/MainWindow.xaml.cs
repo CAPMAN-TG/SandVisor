@@ -13,6 +13,7 @@ namespace SandVisor.Desktop;
 
 public partial class MainWindow : Window {
     private readonly Library lib;
+    private readonly SandManagerService sandManager;
     private readonly DispatcherTimer clock=new(DispatcherPriority.Background){Interval=TimeSpan.FromSeconds(1)};
     private readonly DispatcherTimer frames=new(DispatcherPriority.Background){Interval=TimeSpan.FromMilliseconds(33)};
     private readonly List<Sample> samples=[];
@@ -36,6 +37,7 @@ public partial class MainWindow : Window {
     private static string Duration(double seconds)=>TimeSpan.FromSeconds(seconds).ToString(seconds>=86400?@"d\.hh\:mm\:ss":@"hh\:mm\:ss");
     public MainWindow(Library l) {
         lib=l;
+        sandManager=new SandManagerService(l.Root);
         InitializeComponent();
         Width=Math.Min(Width,SystemParameters.WorkArea.Width-24);
         Height=Math.Min(Height,SystemParameters.WorkArea.Height-20);
@@ -198,6 +200,27 @@ public partial class MainWindow : Window {
         }
     }
     private void Reload(object sender,RoutedEventArgs e){if(!busy){Note("");Refresh(keepTab:true);}}
+    private void OpenSandManager(object sender,RoutedEventArgs e){
+        var page=new SandManagerWindow(sandManager){Owner=this};
+        page.CreateRequested+=CreateFromSandManager;
+        page.Show();
+    }
+    private async void CreateFromSandManager(string iso,IsoOffer? offer,bool bootAfter){
+        if(busy||session!=null){Note("Shut down the running guest before creating and starting another machine.");return;}
+        if(offer is null && MessageBox.Show(this,"This imported ISO has no publisher checksum in SandManager. Create the VM anyway? It will be attached as an explicitly selected, unverified boot image.","Unverified ISO",MessageBoxButton.YesNo,MessageBoxImage.Warning,MessageBoxResult.No)!=MessageBoxResult.Yes)return;
+        try{
+            var starter=offer??new IsoOffer("imported","Imported ISO","Local file","Unknown","x86_64",iso,"","",new FileInfo(iso).Length,Path.GetFileName(iso),"",false,2,2048,128,Graphics.Qxl,24);
+            var settings=new Settings(starter.Cpu,starter.MemoryMiB,starter.VideoMiB,starter.DiskGiB,starter.Graphics,Firmware.Bios,
+                whpx?Accelerator.Whpx:Accelerator.Tcg,Network.Nat,iso,true);
+            var dialog=new MachineDialog(lib,null,settings){Owner=this};
+            if(dialog.ShowDialog()!=true)return;
+            await Operate("Creating VM disk…",async ()=>{
+                var created=await lib.Create(dialog.VmName,dialog.Result);
+                trash=false;Refresh(created.Id);
+                if(bootAfter)await StartCreatedMachine(created);
+            });
+        }catch(Exception ex){Note(ex.Message);}
+    }
     private void EmptyClick(object sender,RoutedEventArgs e){
         if(trash)ShowDeleted(sender,e);else NewMachine(sender,e);
     }
@@ -324,15 +347,18 @@ public partial class MainWindow : Window {
         }
         if(session!=null || !Available)return;
         await Operate("Connecting…",async ()=>{
-            var s=await Task.Run(()=>lib.Start(machine));
-            session=s;paused=powerRequested=false;
-            frame=null;displayed=-1;
-            samples.Clear();
-            _=Observe(s);
-            if(session!=s)return;
-            Refresh(s.Machine.Id);
-            ConsoleTab.IsChecked=true;
+            await StartCreatedMachine(machine);
         });
+    }
+    private async Task StartCreatedMachine(Machine machine){
+        var s=await Task.Run(()=>lib.Start(machine));
+        session=s;paused=powerRequested=false;
+        frame=null;displayed=-1;
+        samples.Clear();
+        _=Observe(s);
+        if(session!=s)return;
+        Refresh(s.Machine.Id);
+        ConsoleTab.IsChecked=true;
     }
     private async Task CheckShutdown(Session s){
         await Task.Delay(TimeSpan.FromSeconds(25));

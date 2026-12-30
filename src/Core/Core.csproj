@@ -3,4 +3,7 @@
     <AssemblyName>SandVisor.Core</AssemblyName>
     <RootNamespace>SandVisor</RootNamespace>
   </PropertyGroup>
+  <ItemGroup>
+    <Content Include="../../catalog/compatibility.json" Link="catalog/compatibility.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

@@ -19,6 +19,7 @@ It was built after a source-level study of VirtualBox showed that its graphics-m
 
 ## Highlights
 
+- **SandManager catalog** — browse tested and unconfirmed Linux editions, choose a desktop environment, and download supported ISOs from publisher sources. The Downloads view shows progress and offers pause, stop, resume, retry and ISO reuse. A verified Debian XFCE download has been exercised; the complete catalog-to-VM boot flow still needs validation. Some editions are listed without a direct download source.
 - **Machine library and presets** — create VMs with a guided dialog: 1 CPU up to `min(64, logical processors)`, 256 MiB–128 GiB RAM in 64 MiB steps, dynamic disks from 1 GiB to 2048 GiB, BIOS or UEFI, and hardware presets. Settings are validated before anything starts.
 - **Power and lifecycle** — start, pause, resume, ACPI shutdown, reset and forced power off through QMP. A Windows job object ensures an unexpected manager exit cannot leave an orphaned VM process behind.
 - **Live console** — keyboard and pointer input, fullscreen (`F11`), fit-to-window, guest resize requests, clipboard-free isolation, and framebuffer capture. The RFB stream is exposed only on an exclusive ephemeral loopback socket and checked against the QEMU process ID.
@@ -26,6 +27,8 @@ It was built after a source-level study of VirtualBox showed that its graphics-m
 - **Graphics options** — VirtIO 2D with real guest-driven resizing, Standard VGA, and QXL at 128 MiB, 256 MiB, 512 MiB, 1 GiB, 2 GiB or 4 GiB. An experimental *QXL + VirGL* mode adds a separate render node for guest OpenGL.
 - **Monitoring that distinguishes memory sources** — host CPU, resident memory, private bytes and disk throughput are sampled live and retained for the latest session. Guest `MemAvailable` and host process working set are reported separately, because on this laptop they differ by hundreds of megabytes.
 - **Evidence-first testing** — the Windows UI test, lifecycle test, graphics probes, stock Alpine installer test and paired VirtualBox comparison all write raw logs, screenshots and machine-readable results under [`evidence/`](evidence/).
+
+See [SandManager documentation](docs/sandmanager.md) for supported catalog sources, download controls, validation and current limitations.
 
 ## Screenshots
 
