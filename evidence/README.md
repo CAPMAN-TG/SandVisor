@@ -2,7 +2,7 @@
 
 This folder contains the raw outputs behind the claims in the README and `docs/`. Each run directory holds engine arguments, engine and serial logs, captured frames or screenshots, and machine-readable results where applicable.
 
-**Publication note:** the only content change made for publication is redaction of the local Windows account name in file paths (`C:\Users\brent\…` becomes `C:\Users\user\…`). Counters, timestamps, logs, images and machine-readable results are otherwise as recorded on the test laptop.
+**Publication note:** the only content change made for publication is replacement of the local Windows account name in file paths with the generic profile folder `C:\Users\user\…`. Counters, timestamps, logs, images and machine-readable results are otherwise as recorded on the test laptop.
 
 ## Summaries
 
