@@ -1,5 +1,11 @@
 # Build, provenance and packaging
 
+## Windows release packaging
+
+`tools/package.ps1` builds self-contained Windows x64 setup and portable launchers under `out/release`, plus SHA-256 checksums. It needs the .NET 10 SDK and a local 7-Zip installation. Run it with a fresh `.work/packaging` directory. Both launchers embed SandVisor and 7-Zip with its license notice; they download the pinned QEMU package directly from its publisher, verify its SHA-512, and extract it without running the QEMU installer. The EDK II variable-store template is fetched separately and checked against its pinned SHA-256. The launchers do not install drivers.
+
+`SandVisor-Portable.exe` creates a new `SandVisor` folder alongside the launcher by default; `SandVisor-Setup.exe` defaults to a folder in the current user's local app data and adds a Start menu shortcut. Both allow the parent folder to be changed and refuse to overwrite an existing SandVisor folder. VM files and downloads live inside that folder. To remove an installation, preserve any VMs and ISO files you want, then delete that folder and its Start menu shortcut if present. The executables are unsigned and require network access for the initial engine download.
+
 The repository is source-first: it contains the project, build scripts, documentation and compact evidence. It intentionally excludes VM state, operating system images, compiler downloads, Oracle software and QEMU binaries. After building, the local installation runs from `app/SandVisor.exe`; keep the application, `runtime`, `media`, `machines` and `SandVisor.root` together.
 
 SandVisor's own source code and documentation are released under the [MIT License](../LICENSE). Upstream components remain under their own terms, as summarized below.
