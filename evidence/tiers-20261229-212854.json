@@ -1,0 +1,77 @@
+{
+  "iso": "c82c6ae5d346facce8794c937e1f8770996c620c558158da5227dd88d5c6d5b4",
+  "runs": [
+    {
+      "video": 128,
+      "firmware": "Bios",
+      "gpu": "Qxl",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-212856-probe-128-b8e0b4",
+      "error": null
+    },
+    {
+      "video": 256,
+      "firmware": "Uefi",
+      "gpu": "Qxl",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-212919-probe-256-015a97",
+      "error": null
+    },
+    {
+      "video": 512,
+      "firmware": "Bios",
+      "gpu": "Qxl",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-213011-probe-512-74c658",
+      "error": null
+    },
+    {
+      "video": 1024,
+      "firmware": "Bios",
+      "gpu": "Qxl",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-213100-probe-1024-1e802d",
+      "error": null
+    },
+    {
+      "video": 2048,
+      "firmware": "Bios",
+      "gpu": "Qxl",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-213115-probe-2048-dacf39",
+      "error": null
+    },
+    {
+      "video": 4096,
+      "firmware": "Bios",
+      "gpu": "Qxl",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-213130-probe-4096-0bc9ca",
+      "error": null
+    },
+    {
+      "video": 128,
+      "firmware": "Bios",
+      "gpu": "Standard",
+      "mode": "probe",
+      "code": 0,
+      "path": "20261229-213147-probe-128-f99f03",
+      "error": null
+    },
+    {
+      "video": 128,
+      "firmware": "Bios",
+      "gpu": "Virtio2D",
+      "mode": "bench",
+      "code": 0,
+      "path": "20261229-213212-bench-128-73cf6f",
+      "error": null
+    }
+  ]
+}

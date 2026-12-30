@@ -1,0 +1,219 @@
+[
+  {
+    "probe": "accelerators",
+    "args": [
+      "-accel",
+      "help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "Accelerators supported in QEMU binary:\ntcg\nwhpx\n",
+    "stderr": ""
+  },
+  {
+    "probe": "display backends",
+    "args": [
+      "-display",
+      "help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "Available display backend types:\nnone\ngtk\nsdl\negl-headless\ncurses\nspice-app\ndbus\n\nSome display backends support suboptions, which can be set with\n   -display backend,option=value,option=value...\nFor a short list of the suboptions for each display, see the top-level -help output; more detail is in the documentation.\n",
+    "stderr": ""
+  },
+  {
+    "probe": "qxl-vga",
+    "args": [
+      "-device",
+      "qxl-vga,help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "qxl-vga options:\n  acpi-index=<uint32>    -  (default: 0)\n  addr=<str>             - Slot and optional function number, example: 06.0 or 06 (default: -1)\n  busnr=<busnr>\n  cmdlog=<uint32>        -  (default: 0)\n  debug=<uint32>         -  (default: 0)\n  failover_pair_id=<str>\n  guestdebug=<uint32>    -  (default: 0)\n  max_outputs=<uint16>   -  (default: 0)\n  multifunction=<bool>   - on/off (default: off)\n  ram_size=<uint32>      -  (default: 67108864)\n  ram_size_mb=<uint32>   -  (default: 4294967295)\n  revision=<uint32>      -  (default: 5)\n  rombar=<int32>         -  (default: -1)\n  romfile=<str>\n  romsize=<uint32>       -  (default: 4294967295)\n  sriov-pf=<str>\n  surfaces=<int32>       -  (default: 1024)\n  vgamem_mb=<uint32>     -  (default: 16)\n  vram64_size_mb=<uint32> -  (default: 4294967295)\n  vram_size=<uint64>     -  (default: 67108864)\n  vram_size_mb=<uint32>  -  (default: 4294967295)\n  x-max-bounce-buffer-size=<size> - Maximum buffer size allocated for bounce buffers used for mapped access to indirect DMA memory (default: 4096)\n  x-pcie-ari-nextfn-1=<bool> - on/off (default: off)\n  x-pcie-err-unc-mask=<bool> - on/off (default: on)\n  x-pcie-ext-tag=<bool>  - on/off (default: on)\n  x-pcie-lnksta-dllla=<bool> - on/off (default: on)\n  xres=<uint32>          -  (default: 0)\n  yres=<uint32>          -  (default: 0)\n",
+    "stderr": ""
+  },
+  {
+    "probe": "VGA",
+    "args": [
+      "-device",
+      "VGA,help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "VGA options:\n  acpi-index=<uint32>    -  (default: 0)\n  addr=<str>             - Slot and optional function number, example: 06.0 or 06 (default: -1)\n  big-endian-framebuffer=<bool>\n  busnr=<busnr>\n  edid=<bool>            - on/off (default: on)\n  failover_pair_id=<str>\n  mmio=<bool>            - on/off (default: on)\n  multifunction=<bool>   - on/off (default: off)\n  qemu-extended-regs=<bool> - on/off (default: on)\n  refresh_rate=<uint32>  -  (default: 0)\n  rombar=<int32>         -  (default: -1)\n  romfile=<str>\n  romsize=<uint32>       -  (default: 4294967295)\n  sriov-pf=<str>\n  vgamem_mb=<uint32>     -  (default: 16)\n  x-max-bounce-buffer-size=<size> - Maximum buffer size allocated for bounce buffers used for mapped access to indirect DMA memory (default: 4096)\n  x-pcie-ari-nextfn-1=<bool> - on/off (default: off)\n  x-pcie-err-unc-mask=<bool> - on/off (default: on)\n  x-pcie-ext-tag=<bool>  - on/off (default: on)\n  x-pcie-lnksta-dllla=<bool> - on/off (default: on)\n  xmax=<uint32>          -  (default: 0)\n  xres=<uint32>          -  (default: 0)\n  ymax=<uint32>          -  (default: 0)\n  yres=<uint32>          -  (default: 0)\n",
+    "stderr": ""
+  },
+  {
+    "probe": "virtio-vga",
+    "args": [
+      "-device",
+      "virtio-vga,help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "virtio-vga options:\n  acpi-index=<uint32>    -  (default: 0)\n  addr=<str>             - Slot and optional function number, example: 06.0 or 06 (default: -1)\n  aer=<bool>             - on/off (default: off)\n  any_layout=<bool>      - on/off (default: on)\n  ats=<bool>             - on/off (default: off)\n  big-endian-framebuffer=<bool>\n  blob=<bool>            - on/off (default: off)\n  busnr=<busnr>\n  disable-legacy=<OnOffAuto> - on/off/auto (default: auto)\n  disable-modern=<bool>  - on/off (default: off)\n  edid=<bool>            - on/off (default: on)\n  event_idx=<bool>       - on/off (default: on)\n  failover_pair_id=<str>\n  hostmem=<size>         -  (default: 0)\n  in_order=<bool>        - on/off (default: off)\n  indirect_desc=<bool>   - on/off (default: on)\n  ioeventfd=<bool>       - on/off (default: off)\n  iommu_platform=<bool>  - on/off (default: off)\n  max_hostmem=<size>     -  (default: 268435456)\n  max_outputs=<uint32>   -  (default: 1)\n  modern-pio-notify=<bool> - on/off (default: off)\n  multifunction=<bool>   - on/off (default: off)\n  notify_on_empty=<bool> - on/off (default: on)\n  outputs=<VirtIOGPUOutputList> - VirtIO GPU output list [{\"name\":\"<name>\"},...]\n  packed=<bool>          - on/off (default: off)\n  page-per-vq=<bool>     - on/off (default: off)\n  queue_reset=<bool>     - on/off (default: on)\n  rombar=<int32>         -  (default: -1)\n  romfile=<str>\n  romsize=<uint32>       -  (default: 4294967295)\n  sriov-pf=<str>\n  use-disabled-flag=<bool> - on/off (default: on)\n  use-started=<bool>     - on/off (default: on)\n  vectors=<uint32>       -  (default: 3)\n  virtio-backend=<child<virtio-gpu-device>>\n  virtio-pci-bus-master-bug-migration=<bool> - on/off (default: off)\n  x-ats-page-aligned=<bool> - on/off (default: on)\n  x-disable-legacy-check=<bool> - on/off (default: off)\n  x-max-bounce-buffer-size=<size> - Maximum buffer size allocated for bounce buffers used for mapped access to indirect DMA memory (default: 4096)\n  x-pcie-ari-nextfn-1=<bool> - on/off (default: off)\n  x-pcie-err-unc-mask=<bool> - on/off (default: on)\n  x-pcie-ext-tag=<bool>  - on/off (default: on)\n  x-pcie-lnksta-dllla=<bool> - on/off (default: on)\n  x-pcie-pm-no-soft-reset=<bool> - on/off (default: off)\n  x-scanout-vmstate-version=<uint8> -  (default: 2)\n  xres=<uint32>          -  (default: 1280)\n  yres=<uint32>          -  (default: 800)\n",
+    "stderr": ""
+  },
+  {
+    "probe": "virtio-vga-gl",
+    "args": [
+      "-device",
+      "virtio-vga-gl,help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "virtio-vga-gl options:\n  acpi-index=<uint32>    -  (default: 0)\n  addr=<str>             - Slot and optional function number, example: 06.0 or 06 (default: -1)\n  aer=<bool>             - on/off (default: off)\n  any_layout=<bool>      - on/off (default: on)\n  ats=<bool>             - on/off (default: off)\n  big-endian-framebuffer=<bool>\n  blob=<bool>            - on/off (default: off)\n  busnr=<busnr>\n  disable-legacy=<OnOffAuto> - on/off/auto (default: auto)\n  disable-modern=<bool>  - on/off (default: off)\n  drm_native_context=<bool> - on/off (default: off)\n  edid=<bool>            - on/off (default: on)\n  event_idx=<bool>       - on/off (default: on)\n  failover_pair_id=<str>\n  hostmem=<size>         -  (default: 0)\n  in_order=<bool>        - on/off (default: off)\n  indirect_desc=<bool>   - on/off (default: on)\n  ioeventfd=<bool>       - on/off (default: off)\n  iommu_platform=<bool>  - on/off (default: off)\n  max_hostmem=<size>     -  (default: 268435456)\n  max_outputs=<uint32>   -  (default: 1)\n  modern-pio-notify=<bool> - on/off (default: off)\n  multifunction=<bool>   - on/off (default: off)\n  notify_on_empty=<bool> - on/off (default: on)\n  outputs=<VirtIOGPUOutputList> - VirtIO GPU output list [{\"name\":\"<name>\"},...]\n  packed=<bool>          - on/off (default: off)\n  page-per-vq=<bool>     - on/off (default: off)\n  queue_reset=<bool>     - on/off (default: on)\n  rombar=<int32>         -  (default: -1)\n  romfile=<str>\n  romsize=<uint32>       -  (default: 4294967295)\n  sriov-pf=<str>\n  stats=<bool>           - on/off (default: off)\n  use-disabled-flag=<bool> - on/off (default: on)\n  use-started=<bool>     - on/off (default: on)\n  vectors=<uint32>       -  (default: 3)\n  venus=<bool>           - on/off (default: off)\n  virtio-backend=<child<virtio-gpu-gl-device>>\n  virtio-pci-bus-master-bug-migration=<bool> - on/off (default: off)\n  x-ats-page-aligned=<bool> - on/off (default: on)\n  x-disable-legacy-check=<bool> - on/off (default: off)\n  x-max-bounce-buffer-size=<size> - Maximum buffer size allocated for bounce buffers used for mapped access to indirect DMA memory (default: 4096)\n  x-pcie-ari-nextfn-1=<bool> - on/off (default: off)\n  x-pcie-err-unc-mask=<bool> - on/off (default: on)\n  x-pcie-ext-tag=<bool>  - on/off (default: on)\n  x-pcie-lnksta-dllla=<bool> - on/off (default: on)\n  x-pcie-pm-no-soft-reset=<bool> - on/off (default: off)\n  x-scanout-vmstate-version=<uint8> -  (default: 2)\n  xres=<uint32>          -  (default: 1280)\n  yres=<uint32>          -  (default: 800)\n",
+    "stderr": ""
+  },
+  {
+    "probe": "virtio-vga-rutabaga",
+    "args": [
+      "-device",
+      "virtio-vga-rutabaga,help"
+    ],
+    "exit": 0,
+    "initialized": false,
+    "stdout": "",
+    "stderr": "C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\runtime\\qemu\\qemu-system-x86_64.exe: -device virtio-vga-rutabaga,help: Device 'virtio-vga-rutabaga' not found\n"
+  },
+  {
+    "probe": "2D control",
+    "args": [
+      "-nodefaults",
+      "-no-user-config",
+      "-accel",
+      "whpx",
+      "-machine",
+      "q35",
+      "-nic",
+      "none",
+      "-cpu",
+      "qemu64,svm=off",
+      "-m",
+      "256",
+      "-S",
+      "-qmp",
+      "stdio",
+      "-display",
+      "none",
+      "-device",
+      "virtio-vga,max_hostmem=128M"
+    ],
+    "exit": 0,
+    "initialized": true,
+    "stdout": "{\"QMP\": {\"version\": {\"qemu\": {\"micro\": 0, \"minor\": 2, \"major\": 11}, \"package\": \"v11.2.0-12142-g6a538989ad\"}, \"capabilities\": []}}\n{\"return\": {}}\n{\"return\": {\"status\": \"prelaunch\", \"running\": false}}\n{\"timestamp\": {\"seconds\": 1798579692, \"microseconds\": 14015}, \"event\": \"SHUTDOWN\", \"data\": {\"guest\": false, \"reason\": \"host-qmp-quit\"}}\n{\"return\": {}}\n",
+    "stderr": "C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\runtime\\qemu\\qemu-system-x86_64.exe: warning: Ignoring request for interrupt vector 0\n"
+  },
+  {
+    "probe": "virgl no GL display",
+    "args": [
+      "-nodefaults",
+      "-no-user-config",
+      "-accel",
+      "whpx",
+      "-machine",
+      "q35",
+      "-nic",
+      "none",
+      "-cpu",
+      "qemu64,svm=off",
+      "-m",
+      "256",
+      "-S",
+      "-qmp",
+      "stdio",
+      "-display",
+      "none",
+      "-device",
+      "virtio-vga-gl"
+    ],
+    "exit": 1,
+    "initialized": false,
+    "stdout": "{\"QMP\": {\"version\": {\"qemu\": {\"micro\": 0, \"minor\": 2, \"major\": 11}, \"package\": \"v11.2.0-12142-g6a538989ad\"}, \"capabilities\": []}}\n",
+    "stderr": "C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\runtime\\qemu\\qemu-system-x86_64.exe: -device virtio-vga-gl: The display backend does not have OpenGL support enabled\nIt can be enabled with '-display BACKEND,gl=on' where BACKEND is the name of the display backend to use.\n"
+  },
+  {
+    "probe": "virgl EGL",
+    "args": [
+      "-nodefaults",
+      "-no-user-config",
+      "-accel",
+      "whpx",
+      "-machine",
+      "q35",
+      "-nic",
+      "none",
+      "-cpu",
+      "qemu64,svm=off",
+      "-m",
+      "256",
+      "-S",
+      "-qmp",
+      "stdio",
+      "-display",
+      "egl-headless",
+      "-device",
+      "virtio-vga-gl"
+    ],
+    "exit": 0,
+    "initialized": true,
+    "stdout": "{\"QMP\": {\"version\": {\"qemu\": {\"micro\": 0, \"minor\": 2, \"major\": 11}, \"package\": \"v11.2.0-12142-g6a538989ad\"}, \"capabilities\": []}}\n{\"return\": {}}\n{\"return\": {\"status\": \"prelaunch\", \"running\": false}}\n{\"timestamp\": {\"seconds\": 1798579694, \"microseconds\": 516456}, \"event\": \"SHUTDOWN\", \"data\": {\"guest\": false, \"reason\": \"host-qmp-quit\"}}\n{\"return\": {}}\n",
+    "stderr": "C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\runtime\\qemu\\qemu-system-x86_64.exe: warning: Ignoring request for interrupt vector 0\n"
+  },
+  {
+    "probe": "Venus EGL",
+    "args": [
+      "-nodefaults",
+      "-no-user-config",
+      "-accel",
+      "whpx",
+      "-machine",
+      "q35",
+      "-nic",
+      "none",
+      "-cpu",
+      "qemu64,svm=off",
+      "-m",
+      "256",
+      "-S",
+      "-qmp",
+      "stdio",
+      "-display",
+      "egl-headless",
+      "-device",
+      "virtio-vga-gl,blob=on,hostmem=256M,venus=on"
+    ],
+    "exit": 0,
+    "initialized": true,
+    "stdout": "{\"QMP\": {\"version\": {\"qemu\": {\"micro\": 0, \"minor\": 2, \"major\": 11}, \"package\": \"v11.2.0-12142-g6a538989ad\"}, \"capabilities\": []}}\n{\"return\": {}}\n{\"return\": {\"status\": \"prelaunch\", \"running\": false}}\n{\"timestamp\": {\"seconds\": 1798579696, \"microseconds\": 343487}, \"event\": \"SHUTDOWN\", \"data\": {\"guest\": false, \"reason\": \"host-qmp-quit\"}}\n{\"return\": {}}\n",
+    "stderr": "C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\runtime\\qemu\\qemu-system-x86_64.exe: warning: Ignoring request for interrupt vector 0\n"
+  },
+  {
+    "probe": "rutabaga Vulkan",
+    "args": [
+      "-nodefaults",
+      "-no-user-config",
+      "-accel",
+      "whpx",
+      "-machine",
+      "q35",
+      "-nic",
+      "none",
+      "-cpu",
+      "qemu64,svm=off",
+      "-m",
+      "256",
+      "-S",
+      "-qmp",
+      "stdio",
+      "-display",
+      "none",
+      "-device",
+      "virtio-vga-rutabaga,hostmem=256M,gfxstream-vulkan=on"
+    ],
+    "exit": 1,
+    "initialized": false,
+    "stdout": "{\"QMP\": {\"version\": {\"qemu\": {\"micro\": 0, \"minor\": 2, \"major\": 11}, \"package\": \"v11.2.0-12142-g6a538989ad\"}, \"capabilities\": []}}\n",
+    "stderr": "C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\runtime\\qemu\\qemu-system-x86_64.exe: -device virtio-vga-rutabaga,hostmem=256M,gfxstream-vulkan=on: 'virtio-vga-rutabaga' is not a valid device model name\n"
+  }
+]

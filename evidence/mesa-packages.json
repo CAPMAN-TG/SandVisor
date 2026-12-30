@@ -1,0 +1,182 @@
+[
+  {
+    "name": "eudev-libs-3.2.15-r1.apk",
+    "sha256": "0c00c71e64aaa40e23729a650313c534ba1e429def925016489302b1d49af055",
+    "size": 28441
+  },
+  {
+    "name": "hwdata-pci-0.413-r0.apk",
+    "sha256": "700b12e557cd85cf27d1862c6029913feca550be448fcb31215f32c84ccc14d0",
+    "size": 377421
+  },
+  {
+    "name": "libbsd-0.12.2-r0.apk",
+    "sha256": "8a28201f388942e81159dd804cf5910a73adae4c3c7ad41a6aa60b2569b4f748",
+    "size": 30410
+  },
+  {
+    "name": "libdisplay-info-0.3.0-r1.apk",
+    "sha256": "0e38540bfdbaea48979b82ece0cd16ace42e176dccc482358221b8adfaf31aa3",
+    "size": 79051
+  },
+  {
+    "name": "libdrm-2.4.134-r0.apk",
+    "sha256": "7d5e04a5a80172aeb8324d2e040a878920ae50d91061c0bcf5a40b357d8824ce",
+    "size": 201615
+  },
+  {
+    "name": "libelf-0.195-r0.apk",
+    "sha256": "3a4d6cc35d04d7bc671c0d95aff95d128849a2928fd437eff0d149a1ecaafe66",
+    "size": 43470
+  },
+  {
+    "name": "libexpat-2.11.0-r0.apk",
+    "sha256": "1d397c489b4790fd35ff5d697882d5dfb3b91dc8d28b214812db36f7505760f6",
+    "size": 65231
+  },
+  {
+    "name": "libffi-3.8.3-r0.apk",
+    "sha256": "85f6ea7727424c3f9102b5f5809c8b191e211471ff60c765877427c44f38ec36",
+    "size": 22828
+  },
+  {
+    "name": "libgcc-15.2.0-r9.apk",
+    "sha256": "fa47fc50c5b1e8d99a4419203b64042d8c022e2d51d53c3770e3931a0ee68c16",
+    "size": 80348
+  },
+  {
+    "name": "libmd-1.3.0-r0.apk",
+    "sha256": "a85a24f8be31a5d61426325864a884c5c9c2684a0557e8b4fb1375f06a3dcaf4",
+    "size": 27914
+  },
+  {
+    "name": "libpciaccess-0.19-r0.apk",
+    "sha256": "e22528957d9a35f5c6d5126a1cefe6999e57fff22b6c19f054324d181a69fc6c",
+    "size": 14740
+  },
+  {
+    "name": "libstdc++-15.2.0-r9.apk",
+    "sha256": "f4929ec367086be137ccf13149faae1675e3a6d5affaa9ed3bb21d8202c3f37f",
+    "size": 961412
+  },
+  {
+    "name": "libx11-1.8.14-r0.apk",
+    "sha256": "72b12f1a2b00d1741ee61de41abbb4e48bb890d72a3e41448c78eb530d84adb6",
+    "size": 867763
+  },
+  {
+    "name": "libxau-1.0.12-r0.apk",
+    "sha256": "ddb80dec5642b0367352488e0e938a12709b48ba07c9c52be805c02e841140b1",
+    "size": 5615
+  },
+  {
+    "name": "libxcb-1.17.0-r2.apk",
+    "sha256": "993fc68886a069c074e87ac3b8182b97af7635d21ccac6105f9ef0dc0fac96d9",
+    "size": 236084
+  },
+  {
+    "name": "libxdmcp-1.1.5-r1.apk",
+    "sha256": "a47c6bf18785807495076f3295c0efc9c98b1dfdd0bec24590ffd2f4072db9c5",
+    "size": 9362
+  },
+  {
+    "name": "libxext-1.3.7-r0.apk",
+    "sha256": "291216ac62b4885a7af342391fe3a59c394a2147f0d22cf3fa52eed4a82ea265",
+    "size": 25344
+  },
+  {
+    "name": "libxml2-2.13.9-r5.apk",
+    "sha256": "2d12b169bf6ad8f21c3c380feaffd2e9fdec76dbe1bb4afb392e832e0342a25c",
+    "size": 495895
+  },
+  {
+    "name": "libxshmfence-1.3.3-r0.apk",
+    "sha256": "225b301507c9637ee116cf1f6143f51f97f2adf5e24366f222f48cfe05e80500",
+    "size": 3895
+  },
+  {
+    "name": "libxxf86vm-1.1.7-r0.apk",
+    "sha256": "e539fbbb177ad5d04c8bf8580e5470888af06ac00868ffce77415edb7c9b4b10",
+    "size": 7656
+  },
+  {
+    "name": "llvm23-libs-23.1.6-r0.apk",
+    "sha256": "7d0676f3bb0ffdca70b6361406451252f142a692ac9077c2e7943e5382a8fe36",
+    "size": 66237121
+  },
+  {
+    "name": "mesa-26.3.2-r0.apk",
+    "sha256": "2a9fcd34b68c0837ed291e49107323aa1e2d1ab12924bf8fc509ab8d4809f2d7",
+    "size": 14345104
+  },
+  {
+    "name": "mesa-dri-gallium-26.3.2-r0.apk",
+    "sha256": "303ae396534f33fef86214d6af1957d7eae17a3589dfe8dda0598319d4b51693",
+    "size": 22003
+  },
+  {
+    "name": "mesa-egl-26.3.2-r0.apk",
+    "sha256": "e56feca389911a96f5ec848b2aa37f696e0f194d8190d5eba5b910e717811bd2",
+    "size": 142315
+  },
+  {
+    "name": "mesa-gbm-26.3.2-r0.apk",
+    "sha256": "57e3a049d2efc298f42e820f97a4877f544c267c2edfb8600594284ac2b7e900",
+    "size": 7008
+  },
+  {
+    "name": "mesa-gl-26.3.2-r0.apk",
+    "sha256": "9100f34b927bfc0ddf825aedfb495cb52056b6af36fe8498e3b0737bf0ef87af",
+    "size": 205559
+  },
+  {
+    "name": "mesa-gles-26.3.2-r0.apk",
+    "sha256": "7a57345f1b35474779cb52463ba181fad2e2063b2378703e2d958ca3c2aa2205",
+    "size": 21709
+  },
+  {
+    "name": "mesa-vulkan-virtio-26.3.2-r0.apk",
+    "sha256": "0610cd1feaa9db7e2e94312c51a570d2336ee7506f742b02c1a15ff396bd22ab",
+    "size": 749861
+  },
+  {
+    "name": "spirv-tools-1.4.357.0-r0.apk",
+    "sha256": "d907a6a2ffdb29b5cc145d6712e5e0a2f0a1b7ec0ec950a269ba245f158e6a58",
+    "size": 1962111
+  },
+  {
+    "name": "vulkan-headers-1.4.360-r0.apk",
+    "sha256": "829497b9cd86c7437f635d37932a13e6abbf34afe84198bfbfab01b9ea9a492b",
+    "size": 3312531
+  },
+  {
+    "name": "vulkan-loader-1.4.360-r0.apk",
+    "sha256": "7431f79b2acb99d0b9771b3334ce774102b4a5ba55b720a475df9a4ddfbfabb0",
+    "size": 210423
+  },
+  {
+    "name": "vulkan-tools-1.4.360-r0.apk",
+    "sha256": "6a4dfd64b862d644f09fcc4d6a38a8009b66c94ba0edc4f14528a23543679ef9",
+    "size": 363005
+  },
+  {
+    "name": "wayland-libs-client-1.26.0-r0.apk",
+    "sha256": "b9f240715e7f7cf14473cc3bc7e3de6c2089d607d8dad2ada4b8aaff6666a1e1",
+    "size": 22951
+  },
+  {
+    "name": "xz-libs-5.8.5-r0.apk",
+    "sha256": "b83186e63e847012ac95f2edd34e61ccf8a6e117079902d576df775846884d5b",
+    "size": 120378
+  },
+  {
+    "name": "zlib-1.4-r0.apk",
+    "sha256": "c81f2e580754a6bebb9b3a17034082d35cfa275723d5a27c47e8bfdfab18aca7",
+    "size": 56759
+  },
+  {
+    "name": "zstd-libs-1.6.0-r1.apk",
+    "sha256": "caf4a298cda1f30b9c538dc51cd6871993f4595d2e05c95d611dab305a713b7b",
+    "size": 346565
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "selected": {
+    "128": {
+      "bar": {
+        "path": "20261229-212856-probe-128-b8e0b4",
+        "video_mib": 128,
+        "firmware": "Bios",
+        "peak_process_mib": 421.6,
+        "peak_private_mib": 863.4,
+        "min_free_mib": 975,
+        "test": "full",
+        "covered_bytes": 134217728,
+        "last": "751af714"
+      },
+      "driver": {
+        "path": "20261230-024821-surfaces-128-db0a3f",
+        "video_mib": 128,
+        "firmware": "Bios",
+        "peak_process_mib": 422.0,
+        "peak_private_mib": 863.6,
+        "min_free_mib": 3374,
+        "test": "GEM",
+        "objects": 9,
+        "occupied_bytes": 3145728,
+        "pool_bytes": 134217728,
+        "allocated_bytes": 131072000,
+        "pixel_bytes": 130998272,
+        "covered_bytes": 8040
+      }
+    },
+    "256": {
+      "bar": {
+        "path": "20261229-212919-probe-256-015a97",
+        "video_mib": 256,
+        "firmware": "Uefi",
+        "peak_process_mib": 581.5,
+        "peak_private_mib": 864.2,
+        "min_free_mib": 762,
+        "test": "full",
+        "covered_bytes": 268435456,
+        "last": "931af714"
+      },
+      "driver": {
+        "path": "20261230-024838-surfaces-256-89aa4b",
+        "video_mib": 256,
+        "firmware": "Bios",
+        "peak_process_mib": 549.4,
+        "peak_private_mib": 991.4,
+        "min_free_mib": 3472,
+        "test": "GEM",
+        "objects": 17,
+        "occupied_bytes": 3145728,
+        "pool_bytes": 268435456,
+        "allocated_bytes": 265289728,
+        "pixel_bytes": 265150464,
+        "covered_bytes": 16264
+      }
+    },
+    "512": {
+      "bar": {
+        "path": "20261229-213011-probe-512-74c658",
+        "video_mib": 512,
+        "firmware": "Bios",
+        "peak_process_mib": 802.5,
+        "peak_private_mib": 1248.1,
+        "min_free_mib": 828,
+        "test": "full",
+        "covered_bytes": 536870912,
+        "last": "5f1af714"
+      },
+      "driver": {
+        "path": "20261230-024853-surfaces-512-5aacc8",
+        "video_mib": 512,
+        "firmware": "Bios",
+        "peak_process_mib": 805.1,
+        "peak_private_mib": 1248.2,
+        "min_free_mib": 1786,
+        "test": "GEM",
+        "objects": 33,
+        "occupied_bytes": 3145728,
+        "pool_bytes": 536870912,
+        "allocated_bytes": 533725184,
+        "pixel_bytes": 533454848,
+        "covered_bytes": 32712
+      }
+    },
+    "1024": {
+      "bar": {
+        "path": "20261230-024301-full-1024-825ddb",
+        "video_mib": 1024,
+        "firmware": "Bios",
+        "peak_process_mib": 1312.8,
+        "peak_private_mib": 1761.5,
+        "min_free_mib": 2624,
+        "test": "full",
+        "covered_bytes": 1073741824,
+        "last": "c71af714"
+      },
+      "driver": {
+        "path": "20261230-024915-surfaces-1024-b49598",
+        "video_mib": 1024,
+        "firmware": "Bios",
+        "peak_process_mib": 1320.0,
+        "peak_private_mib": 1761.6,
+        "min_free_mib": 845,
+        "test": "GEM",
+        "objects": 65,
+        "occupied_bytes": 3145728,
+        "pool_bytes": 1073741824,
+        "allocated_bytes": 1070596096,
+        "pixel_bytes": 1070063616,
+        "covered_bytes": 65608
+      }
+    },
+    "2048": {
+      "bar": {
+        "path": "20261230-024052-full-2048-b47f75",
+        "video_mib": 2048,
+        "firmware": "Bios",
+        "peak_process_mib": 2272.7,
+        "peak_private_mib": 2786.9,
+        "min_free_mib": 945,
+        "test": "full",
+        "covered_bytes": 2147483648,
+        "last": "371af714"
+      },
+      "driver": {
+        "path": "20261230-024953-surfaces-2048-958931",
+        "video_mib": 2048,
+        "firmware": "Bios",
+        "peak_process_mib": 2341.8,
+        "peak_private_mib": 2787.7,
+        "min_free_mib": 839,
+        "test": "GEM",
+        "objects": 129,
+        "occupied_bytes": 3145728,
+        "pool_bytes": 2147483648,
+        "allocated_bytes": 2144337920,
+        "pixel_bytes": 2143281152,
+        "covered_bytes": 131400
+      }
+    },
+    "4096": {
+      "bar": {
+        "path": "20261230-025148-full-4096-2a2b47",
+        "video_mib": 4096,
+        "firmware": "Bios",
+        "peak_process_mib": 4319.9,
+        "peak_private_mib": 4840.3,
+        "min_free_mib": 240,
+        "test": "full",
+        "covered_bytes": 4294967296,
+        "last": "171af714"
+      },
+      "driver": {
+        "path": "20261230-025031-surfaces-4096-4ca055",
+        "video_mib": 4096,
+        "firmware": "Bios",
+        "peak_process_mib": 4373.0,
+        "peak_private_mib": 4840.1,
+        "min_free_mib": 635,
+        "test": "GEM",
+        "objects": 257,
+        "occupied_bytes": 3145728,
+        "pool_bytes": 4294967296,
+        "allocated_bytes": 4291821568,
+        "pixel_bytes": 4289716224,
+        "covered_bytes": 262984
+      }
+    }
+  },
+  "presentation": {
+    "path": "screen-Virgl-20261230-025734",
+    "pixels": 100800,
+    "mismatches": 0,
+    "png_sha256": "dd3377db39113231986b7716b68da2c951e5a8e1bd4b60da22fe062405fc8a74"
+  },
+  "valid": [
+    {
+      "path": "20261229-212856-probe-128-b8e0b4",
+      "video_mib": 128,
+      "firmware": "Bios",
+      "peak_process_mib": 421.6,
+      "peak_private_mib": 863.4,
+      "min_free_mib": 975,
+      "test": "full",
+      "covered_bytes": 134217728,
+      "last": "751af714"
+    },
+    {
+      "path": "20261229-212919-probe-256-015a97",
+      "video_mib": 256,
+      "firmware": "Uefi",
+      "peak_process_mib": 581.5,
+      "peak_private_mib": 864.2,
+      "min_free_mib": 762,
+      "test": "full",
+      "covered_bytes": 268435456,
+      "last": "931af714"
+    },
+    {
+      "path": "20261229-213011-probe-512-74c658",
+      "video_mib": 512,
+      "firmware": "Bios",
+      "peak_process_mib": 802.5,
+      "peak_private_mib": 1248.1,
+      "min_free_mib": 828,
+      "test": "full",
+      "covered_bytes": 536870912,
+      "last": "5f1af714"
+    },
+    {
+      "path": "20261229-213100-probe-1024-1e802d",
+      "video_mib": 1024,
+      "firmware": "Bios",
+      "peak_process_mib": 362.6,
+      "peak_private_mib": 1761.8,
+      "min_free_mib": 1461,
+      "test": "sampled",
+      "covered_bytes": 65540,
+      "last": "c71af714"
+    },
+    {
+      "path": "20261229-213115-probe-2048-dacf39",
+      "video_mib": 2048,
+      "firmware": "Bios",
+      "peak_process_mib": 427.0,
+      "peak_private_mib": 2787.3,
+      "min_free_mib": 1949,
+      "test": "sampled",
+      "covered_bytes": 131076,
+      "last": "371af714"
+    },
+    {
+      "path": "20261229-213130-probe-4096-0bc9ca",
+      "video_mib": 4096,
+      "firmware": "Bios",
+      "peak_process_mib": 555.2,
+      "peak_private_mib": 4839.3,
+      "min_free_mib": 1649,
+      "test": "sampled",
+      "covered_bytes": 262148,
+      "last": "171af714"
+    },
+    {
+      "path": "20261230-024052-full-2048-b47f75",
+      "video_mib": 2048,
+      "firmware": "Bios",
+      "peak_process_mib": 2272.7,
+      "peak_private_mib": 2786.9,
+      "min_free_mib": 945,
+      "test": "full",
+      "covered_bytes": 2147483648,
+      "last": "371af714"
+    },
+    {
+      "path": "20261230-024301-full-1024-825ddb",
+      "video_mib": 1024,
+      "firmware": "Bios",
+      "peak_process_mib": 1312.8,
+      "peak_private_mib": 1761.5,
+      "min_free_mib": 2624,
+      "test": "full",
+      "covered_bytes": 1073741824,
+      "last": "c71af714"
+    },
+    {
+      "path": "20261230-025148-full-4096-2a2b47",
+      "video_mib": 4096,
+      "firmware": "Bios",
+      "peak_process_mib": 4319.9,
+      "peak_private_mib": 4840.3,
+      "min_free_mib": 240,
+      "test": "full",
+      "covered_bytes": 4294967296,
+      "last": "171af714"
+    },
+    {
+      "path": "20261230-024821-surfaces-128-db0a3f",
+      "video_mib": 128,
+      "firmware": "Bios",
+      "peak_process_mib": 422.0,
+      "peak_private_mib": 863.6,
+      "min_free_mib": 3374,
+      "test": "GEM",
+      "objects": 9,
+      "occupied_bytes": 3145728,
+      "pool_bytes": 134217728,
+      "allocated_bytes": 131072000,
+      "pixel_bytes": 130998272,
+      "covered_bytes": 8040
+    },
+    {
+      "path": "20261230-024838-surfaces-256-89aa4b",
+      "video_mib": 256,
+      "firmware": "Bios",
+      "peak_process_mib": 549.4,
+      "peak_private_mib": 991.4,
+      "min_free_mib": 3472,
+      "test": "GEM",
+      "objects": 17,
+      "occupied_bytes": 3145728,
+      "pool_bytes": 268435456,
+      "allocated_bytes": 265289728,
+      "pixel_bytes": 265150464,
+      "covered_bytes": 16264
+    },
+    {
+      "path": "20261230-024853-surfaces-512-5aacc8",
+      "video_mib": 512,
+      "firmware": "Bios",
+      "peak_process_mib": 805.1,
+      "peak_private_mib": 1248.2,
+      "min_free_mib": 1786,
+      "test": "GEM",
+      "objects": 33,
+      "occupied_bytes": 3145728,
+      "pool_bytes": 536870912,
+      "allocated_bytes": 533725184,
+      "pixel_bytes": 533454848,
+      "covered_bytes": 32712
+    },
+    {
+      "path": "20261230-024915-surfaces-1024-b49598",
+      "video_mib": 1024,
+      "firmware": "Bios",
+      "peak_process_mib": 1320.0,
+      "peak_private_mib": 1761.6,
+      "min_free_mib": 845,
+      "test": "GEM",
+      "objects": 65,
+      "occupied_bytes": 3145728,
+      "pool_bytes": 1073741824,
+      "allocated_bytes": 1070596096,
+      "pixel_bytes": 1070063616,
+      "covered_bytes": 65608
+    },
+    {
+      "path": "20261230-024953-surfaces-2048-958931",
+      "video_mib": 2048,
+      "firmware": "Bios",
+      "peak_process_mib": 2341.8,
+      "peak_private_mib": 2787.7,
+      "min_free_mib": 839,
+      "test": "GEM",
+      "objects": 129,
+      "occupied_bytes": 3145728,
+      "pool_bytes": 2147483648,
+      "allocated_bytes": 2144337920,
+      "pixel_bytes": 2143281152,
+      "covered_bytes": 131400
+    },
+    {
+      "path": "20261230-025031-surfaces-4096-4ca055",
+      "video_mib": 4096,
+      "firmware": "Bios",
+      "peak_process_mib": 4373.0,
+      "peak_private_mib": 4840.1,
+      "min_free_mib": 635,
+      "test": "GEM",
+      "objects": 257,
+      "occupied_bytes": 3145728,
+      "pool_bytes": 4294967296,
+      "allocated_bytes": 4291821568,
+      "pixel_bytes": 4289716224,
+      "covered_bytes": 262984
+    }
+  ],
+  "other_attempts": [
+    "20261230-024420-surfaces-128-4bde02",
+    "20261230-024548-surfaces-128-f6c00c",
+    "20261230-024642-surfaces-128-c16312",
+    "20261230-024728-surfaces-128-6e42c0"
+  ]
+}

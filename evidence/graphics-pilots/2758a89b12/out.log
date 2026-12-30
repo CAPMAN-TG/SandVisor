@@ -1,0 +1,15 @@
+[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001HBdsDxe: loading Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x1,0xFFFF,0x0)
+BdsDxe: starting Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x1,0xFFFF,0x0)
+error: /home/buildozer/aports/main/grub/src/grub-2.16/grub-core/commands/search.c:grub_search_label:371:no such device: alpine-virt 3.25.1 x86_64.
+  Booting `SandVisor Linux'
+
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=268435456
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=268435456
+SV BAR index=4 bytes=268435456 covered=268435456 stride_bytes=4 errors=0 elapsed_ms=16723.18 last=931af714
+SV READY uptime_ms=18676.31 kernel=7.3.9-0-virt total_kib=343220 available_kib=261252 cpus=1
+SV DRIVER name=qxl
+SV QXL surface_bytes=4194304 errors=0
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=723.016 mpix_s=106.222
+SV COMPLETE rc=0
+[   23.594528] reboot: Power down

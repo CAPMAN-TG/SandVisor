@@ -1,0 +1,22 @@
+Initial screen 720x400 version=417 ext=True
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1af4 device=1050 bar0=8388608 bar2=16384 bar4=4096
+SV READY uptime_ms=4262.42 kernel=7.3.9-0-virt total_kib=478164 available_kib=382908 cpus=1
+[1;35mcard0[m       [1;35mrenderD128[m
+[    4.295828] [drm] features: +virgl +edid -resource_blob -host_visible
+[    4.295840] [drm] features: +context_init -blob_alignment
+[    4.323441] [drm] Initialized virtio_gpu 0.1.0 for 0000:00:01.0 on minor 0
+[    4.432196] [drm:virtio_gpu_dequeue_ctrl_func [virtio_gpu]] *ERROR* response 0x1203 (command 0x103)
+[    4.432237] [drm:virtio_gpu_dequeue_ctrl_func [virtio_gpu]] *ERROR* response 0x1203 (command 0x103)
+[    4.478241] virtio-pci 0000:00:01.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+SV GL EGL=1.5 vendor=Mesa version=2.1 Mesa 26.3.2 renderer=virgl (ANGLE (Intel, Intel(R) Graphics (0x00007D45) Direct3...)
+SV GL triangle_pixels=4032 errors=0 gl_error=0
+SV GL status=0
+SV VK failure=-3 at vkEnumeratePhysicalDevices(instance,&count,&gpu)
+SV VK status=1
+SV GPU shutdown
+[    9.879836] reboot: Power down
+
+PASS

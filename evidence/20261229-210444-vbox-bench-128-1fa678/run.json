@@ -1,0 +1,831 @@
+{
+  "Platform": "VirtualBox",
+  "Engine": "7.2.24r175303",
+  "Id": "1fa67855-0b96-44e9-8687-cd6a40f14f7c",
+  "Settings": {
+    "Cpu": 1,
+    "Memory": 384,
+    "Video": 128,
+    "Graphics": "VMSVGA",
+    "Firmware": "Bios",
+    "Network": "Offline",
+    "DiskGiB": 1
+  },
+  "ReadySeconds": 26.07508219999727,
+  "TotalSeconds": 43.74958129998413,
+  "StartFreeMiB": 1555,
+  "StartCommitMiB": 5498,
+  "Samples": [
+    {
+      "Seconds": 0.024117900000419468,
+      "CpuPercent": 0.0,
+      "Resident": 106496,
+      "Private": 532480,
+      "HostAvailable": 1555,
+      "CommitFree": 5498,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 0.5471714999875985,
+      "CpuPercent": 5.334402767702897,
+      "Resident": 30289920,
+      "Private": 22904832,
+      "HostAvailable": 1553,
+      "CommitFree": 5485,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 1.0872872000036296,
+      "CpuPercent": 5.992432996783982,
+      "Resident": 24330240,
+      "Private": 16998400,
+      "HostAvailable": 1529,
+      "CommitFree": 5482,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 1.5925487999920733,
+      "CpuPercent": 5.522245449668821,
+      "Resident": 24539136,
+      "Private": 17104896,
+      "HostAvailable": 1543,
+      "CommitFree": 5488,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 2.1286953999951947,
+      "CpuPercent": 2.0816534667289335,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1558,
+      "CommitFree": 5491,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 2.6665394000010565,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1567,
+      "CommitFree": 5495,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 3.2158395999867935,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1553,
+      "CommitFree": 5485,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 3.766740499995649,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1529,
+      "CommitFree": 5375,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 4.2923635999904945,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1466,
+      "CommitFree": 5293,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 4.833288199995877,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1455,
+      "CommitFree": 5326,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 5.376305999991018,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1497,
+      "CommitFree": 5402,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 5.9141220999881625,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1536,
+      "CommitFree": 5472,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 6.455165299994405,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1528,
+      "CommitFree": 5464,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 6.991860199981602,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1511,
+      "CommitFree": 5467,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 7.529179399978602,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1510,
+      "CommitFree": 5469,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 8.068519299995387,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1527,
+      "CommitFree": 5476,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 8.607623199990485,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1532,
+      "CommitFree": 5465,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 9.151292199996533,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1525,
+      "CommitFree": 5455,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 9.689299399993615,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1516,
+      "CommitFree": 5452,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 10.21656069997698,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1516,
+      "CommitFree": 5444,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 10.751070199999958,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1521,
+      "CommitFree": 5444,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 11.28829689999111,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1454,
+      "CommitFree": 5425,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 11.819231300003594,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1449,
+      "CommitFree": 5029,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 12.351910899975337,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1431,
+      "CommitFree": 5015,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 12.88838059999398,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1410,
+      "CommitFree": 4986,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 13.396860699984245,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1356,
+      "CommitFree": 4861,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 13.941130199993495,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1273,
+      "CommitFree": 4864,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 14.482923699979438,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1268,
+      "CommitFree": 4845,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 14.987165300000925,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1245,
+      "CommitFree": 4843,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 15.529880899994168,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1284,
+      "CommitFree": 4848,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 16.06922360000317,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1278,
+      "CommitFree": 4847,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 16.57279499998549,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1278,
+      "CommitFree": 4845,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 17.080726499989396,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1271,
+      "CommitFree": 4847,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 17.624015399982454,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1261,
+      "CommitFree": 4822,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 18.168872199981706,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1200,
+      "CommitFree": 4718,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 18.71612549998099,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1196,
+      "CommitFree": 4687,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 19.260716899996623,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1238,
+      "CommitFree": 4858,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 19.80675789999077,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1223,
+      "CommitFree": 4865,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 20.357079099980183,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1188,
+      "CommitFree": 4848,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 20.909924199979287,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1183,
+      "CommitFree": 4870,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 21.45886309997877,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1193,
+      "CommitFree": 4864,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 21.968583699985174,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1184,
+      "CommitFree": 4865,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 22.506598199979635,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1181,
+      "CommitFree": 4861,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 23.046268999984022,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1200,
+      "CommitFree": 4892,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 23.585343499988085,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1182,
+      "CommitFree": 4884,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 24.126398199994583,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1186,
+      "CommitFree": 4893,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 24.673252499982482,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1174,
+      "CommitFree": 4892,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 25.194671999983257,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1168,
+      "CommitFree": 4892,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 25.74062519997824,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1149,
+      "CommitFree": 4874,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 26.265672199981054,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1123,
+      "CommitFree": 4866,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 27.234427999996115,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1087,
+      "CommitFree": 4775,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 27.781111799995415,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1095,
+      "CommitFree": 4802,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 28.329610699991463,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1078,
+      "CommitFree": 4798,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 28.871254199999385,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1090,
+      "CommitFree": 4852,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 29.379672599985497,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1133,
+      "CommitFree": 4841,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 29.922924399987096,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1152,
+      "CommitFree": 4854,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 30.465374699997483,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1154,
+      "CommitFree": 4855,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 31.01130159999593,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1139,
+      "CommitFree": 4856,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 31.55281009999453,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1139,
+      "CommitFree": 4856,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 32.10288849999779,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1141,
+      "CommitFree": 4857,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 32.65358159999596,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1141,
+      "CommitFree": 4855,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 33.198671499994816,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1138,
+      "CommitFree": 4854,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 33.74638279998908,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1133,
+      "CommitFree": 4850,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 34.287171399977524,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1145,
+      "CommitFree": 4857,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 34.80578739999328,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1143,
+      "CommitFree": 4855,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 35.350011599977734,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1143,
+      "CommitFree": 4862,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 35.892711199994665,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1155,
+      "CommitFree": 4883,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 36.434459899988724,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1159,
+      "CommitFree": 4881,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 36.97983229998499,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1149,
+      "CommitFree": 4878,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 37.530808799987426,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1150,
+      "CommitFree": 4878,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 38.07490759997745,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1159,
+      "CommitFree": 4881,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 38.61701549999998,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1164,
+      "CommitFree": 4885,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 39.16121939997538,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1170,
+      "CommitFree": 4883,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 39.67204320000019,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1181,
+      "CommitFree": 4878,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 40.21333099997719,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1177,
+      "CommitFree": 4881,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 40.756262299983064,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1176,
+      "CommitFree": 4875,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 41.295879999990575,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1194,
+      "CommitFree": 4868,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 41.80833299999358,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1204,
+      "CommitFree": 4868,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 42.35443059998215,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1201,
+      "CommitFree": 4868,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 42.89764819998527,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1192,
+      "CommitFree": 4869,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 43.45994770000107,
+      "CpuPercent": 0.0,
+      "Resident": 9940992,
+      "Private": 2416640,
+      "HostAvailable": 1195,
+      "CommitFree": 4863,
+      "Threads": 1,
+      "State": "running"
+    }
+  ],
+  "MediaSHA256": "c82c6ae5d346facce8794c937e1f8770996c620c558158da5227dd88d5c6d5b4"
+}

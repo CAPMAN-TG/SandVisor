@@ -1,0 +1,6 @@
+{"QMP": {"version": {"qemu": {"micro": 0, "minor": 2, "major": 11}, "package": "v11.2.0-12142-g6a538989ad"}, "capabilities": []}}
+{"return": {}}
+{"timestamp": {"seconds": 1798562758, "microseconds": 282449}, "event": "RTC_CHANGE", "data": {"offset": -1, "qom-path": "/machine/unattached/device[2]/rtc"}}
+{"return": {}}
+{"return": {}}
+{"timestamp": {"seconds": 1798562801, "microseconds": 173187}, "event": "SHUTDOWN", "data": {"guest": true, "reason": "guest-shutdown"}}

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>SandVisor.Tests</AssemblyName>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>../Desktop/app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../Desktop/Desktop.csproj" /></ItemGroup>
+</Project>

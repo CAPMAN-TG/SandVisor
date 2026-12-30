@@ -1,0 +1,11 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1234 device=1111 bar0=134217728 bar2=4096
+SV PCI vendor=1234 device=1111 bar0=134217728 bar2=4096
+SV BAR index=0 bytes=134217728 covered=134217728 stride_bytes=4 errors=0 elapsed_ms=7908.45 last=751af714
+SV READY uptime_ms=10593.48 kernel=7.3.9-0-virt total_kib=349144 available_kib=259980 cpus=1
+SV DRIVER name=bochs-drm
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=2652.587 mpix_s=28.953
+SV COMPLETE rc=0
+[   17.255831] reboot: Power down

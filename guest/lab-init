@@ -1,0 +1,28 @@
+#!/bin/sh
+# PID 1 of the installed, single-user, offline lab. Deliberately no network login.
+export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin HOME=/root TERM=linux
+hostname sandvisor
+cd /root || exit 1
+finish() {
+    echo "SV SYNC"
+    sync
+    mount -o remount,ro / || sync
+    poweroff -f
+    sleep 10
+}
+trap finish USR1 TERM INT
+/svlab power &
+export PS1='\033[1;36msandvisor\033[0m:\w # '
+{
+    printf '\033[2J\033[H\n  \033[1;36mSANDVISOR\033[0m    /    Alpine Linux %s\n\n' "$(cat /etc/alpine-release)"
+    printf '  Kernel      %s   %s\n' "$(uname -r)" "$(uname -m)"
+    printf '  Storage     %s mounted on /    |    changes persist on disk\n' "$(awk '$2=="/"{print $1}' /proc/mounts)"
+    printf '  Console     Local root shell    |    network services off\n\n'
+    printf '  Try   \033[1;37mfree -m\033[0m   \033[1;37mdf -h\033[0m   \033[1;37muname -a\033[0m   \033[1;37m/svlab ready\033[0m\n'
+    printf '  Type \033[1;37mexit\033[0m to sync the disk and shut down.\n\n'
+} >/dev/tty1
+echo "SV ROOT label=SVROOT disk=/dev/sda3"
+setsid /bin/sh -c 'exec /bin/sh -i </dev/tty1 >/dev/tty1 2>&1' &
+shell=$!
+wait "$shell"
+finish

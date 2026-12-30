@@ -1,0 +1,30 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1af4 device=1050 bar0=8388608 bar1=4096 bar2=16384 bar4=268435456
+SV READY uptime_ms=14674.37 kernel=7.3.9-0-virt total_kib=478168 available_kib=394464 cpus=1
+ls: /dev/dri: No such file or directory
+[    9.519674] [drm:virtio_gpu_init.cold [virtio_gpu]] *ERROR* timed out waiting for cap set 0
+[   14.638664] [drm:virtio_gpu_init.cold [virtio_gpu]] *ERROR* timed out waiting for display info
+[   14.641407] Modules linked in: virtio_gpu(+) virtio_dma_buf bochs drm_shmem_helper vboxvideo drm_vram_helper vmwgfx drm_client_lib drm_ttm_helper drm_kms_helper fb fb_sys_fops sysimgblt sysfillrect syscopyarea ttm drm i2c_core drm_panel_orientation_quirks evdev button sd_mod
+[   14.641541]  virtio_gpu_free_vbufs+0x14/0x30 [virtio_gpu]
+[   14.641564]  virtio_gpu_init.cold+0x209/0x59b [virtio_gpu]
+[   14.641589]  virtio_gpu_probe+0x98/0x100 [virtio_gpu]
+[   14.641658]  ? __pfx_init_module+0x10/0x10 [virtio_gpu]
+[   14.641675]  virtio_gpu_driver_init+0x4b/0xff0 [virtio_gpu]
+[   14.641684]  ? __pfx_init_module+0x10/0x10 [virtio_gpu]
+[   14.641911] kmem_cache_destroy virtio-gpu-vbufs: Slab cache still has objects when called from virtio_gpu_free_vbufs+0x14/0x30 [virtio_gpu]
+[   14.642047] Modules linked in: virtio_gpu(+) virtio_dma_buf bochs drm_shmem_helper vboxvideo drm_vram_helper vmwgfx drm_client_lib drm_ttm_helper drm_kms_helper fb fb_sys_fops sysimgblt sysfillrect syscopyarea ttm drm i2c_core drm_panel_orientation_quirks evdev button sd_mod
+[   14.642140]  virtio_gpu_free_vbufs+0x14/0x30 [virtio_gpu]
+[   14.642150]  virtio_gpu_init.cold+0x209/0x59b [virtio_gpu]
+[   14.642167]  virtio_gpu_probe+0x98/0x100 [virtio_gpu]
+[   14.642236]  ? __pfx_init_module+0x10/0x10 [virtio_gpu]
+[   14.642249]  virtio_gpu_driver_init+0x4b/0xff0 [virtio_gpu]
+[   14.642258]  ? __pfx_init_module+0x10/0x10 [virtio_gpu]
+[   14.645327] virtio_gpu virtio0: probe with driver virtio_gpu failed with error -110
+DRM node: No such file or directory
+SV GL status=1
+SV VK failure=-3 at vkEnumeratePhysicalDevices(instance,&count,&gpu)
+SV VK status=1
+SV GPU shutdown
+[   16.404112] reboot: Power down

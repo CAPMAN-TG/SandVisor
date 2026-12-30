@@ -1,0 +1,64 @@
+[
+  {
+    "pilot": "c4b29149e0",
+    "bar": "SV BAR index=4 bytes=134217728 covered=134217728 stride_bytes=4 errors=0 elapsed_ms=7869.50 last=751af714",
+    "complete": false,
+    "surface": false
+  },
+  {
+    "pilot": "58c0ffe488",
+    "bar": null,
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "2758a89b12",
+    "bar": "SV BAR index=4 bytes=268435456 covered=268435456 stride_bytes=4 errors=0 elapsed_ms=16723.18 last=931af714",
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "c7da0e85dd",
+    "bar": null,
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "909e710c0b",
+    "bar": "SV BAR index=4 bytes=536870912 covered=536870912 stride_bytes=4 errors=0 elapsed_ms=31330.96 last=5f1af714",
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "01ed58a3f7",
+    "bar": "SV BAR index=4 bytes=1073741824 covered=65540 stride_bytes=65536 errors=0 elapsed_ms=1028.03 last=c71af714",
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "5ec8856f84",
+    "bar": "SV BAR index=4 bytes=1073741824 covered=1073741824 stride_bytes=4 errors=0 elapsed_ms=57369.65 last=c71af714",
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "34e53cbf19",
+    "bar": "SV BAR index=4 bytes=2147483648 covered=131076 stride_bytes=65536 errors=0 elapsed_ms=1773.49 last=371af714",
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  },
+  {
+    "pilot": "d3fe80764e",
+    "bar": "SV BAR index=4 bytes=4294967296 covered=262148 stride_bytes=65536 errors=0 elapsed_ms=3183.61 last=171af714",
+    "complete": true,
+    "surface": true,
+    "final_pixel_match": true
+  }
+]

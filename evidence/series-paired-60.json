@@ -1,0 +1,48 @@
+{
+  "order": "VSSVVS",
+  "seconds": 60,
+  "iso": "c82c6ae5d346facce8794c937e1f8770996c620c558158da5227dd88d5c6d5b4",
+  "runs": [
+    {
+      "engine": "V",
+      "code": 0,
+      "path": "20261229-210754-vbox-bench-128-e44436",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-210924-bench-128-37ef3a",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-211041-bench-128-b41d8b",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "V",
+      "code": 0,
+      "path": "20261229-211157-vbox-bench-128-8114d4",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "V",
+      "code": 1,
+      "path": "20261229-211328-vbox-bench-128-b2c67b",
+      "error": "                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Guest failed. Check C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\evidence\\20261229-211328-vbox-bench-128-b2c67b\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\tools\\vbox_trial.py\", line 143, in <module>\n    status=ours()\n  File \"C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\tools\\vbox_trial.py\", line 36, in ours\n    data=info()\n  File \"C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\tools\\vbox_trial.py\", line 34, in info\n    def info():return v('showvminfo',uid,'--machinereadable')\n                      ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\LAPTOP-PROJECTS\\SandVisor\\tools\\vbox_trial.py\", line 32, in v\n    if required and p.returncode: raise RuntimeError(p.stderr[-1200:]+' '+p.stdout[-400:])\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: VBoxManage.exe: error: Could not find a registered machine with UUID {b2c67b74-8d61-4fab-a146-ae7f12ac00bc}\nVBoxManage.exe: error: Details: code VBOX_E_OBJECT_NOT_FOUND (0x80bb0001), component VirtualBoxWrap, interface IVirtualBox, callee IUnknown\nVBoxManage.exe: error: Context: \"FindMachine(Bstr(VMNameOrUuid).raw(), machine.asOutParam())\" at line 3249 of file VBoxManageInfo.cpp\n \n"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-211338-bench-128-e3185e",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    }
+  ]
+}

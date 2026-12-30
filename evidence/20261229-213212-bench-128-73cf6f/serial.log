@@ -1,0 +1,11 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1af4 device=1050 bar0=8388608 bar2=16384 bar4=4096
+SV READY uptime_ms=2506.28 kernel=7.3.9-0-virt total_kib=349144 available_kib=258576 cpus=1
+SV DRIVER name=virtio_gpu
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=2836.746 mpix_s=27.073
+SV STORAGE mib=64 write_mibs=143.85 read_verify_mibs=172.48 errors=0
+SV STRESS seconds=4.009 rounds=310 errors=0
+SV COMPLETE rc=0
+[   14.503384] reboot: Power down

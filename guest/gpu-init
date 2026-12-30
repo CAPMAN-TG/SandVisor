@@ -1,0 +1,31 @@
+#!/bin/sh
+# Disposable diskless graphics tests. Shared libraries are backed by the read-only CD.
+set -u
+bb=/usr/bin/busybox
+finish() {
+    echo "SV GPU shutdown"
+    $bb sync
+    $bb poweroff -f
+    $bb sleep 10
+}
+$bb mkdir -p /cd /tmp/xdg
+$bb chmod 700 /tmp/xdg
+if ! $bb mount -t iso9660 -o ro /dev/sr0 /cd; then
+    echo "SV GPU cd_failed"
+    finish
+fi
+while read -r src dst; do
+    $bb mkdir -p "$($bb dirname "$dst")"
+    [ -e "$dst" ] || $bb ln -s "$src" "$dst"
+done </sv/links
+export XDG_RUNTIME_DIR=/tmp/xdg
+export VK_DRIVER_FILES=/usr/share/vulkan/icd.d/virtio_icd.x86_64.json
+export MESA_SHADER_CACHE_DISABLE=true
+$bb ls /dev/dri
+$bb dmesg | $bb grep -E 'virtio_gpu|drm.*features|virgl|virtio_gpu.*resource|[vV]enus' | $bb tail -18
+printf '\033[2J\033[H\n  \033[1;36mSANDVISOR\033[0m    /    Linux graphics diagnostic\n\n  VirGL    OpenGL draw and readback\n  QXL      Display via a guest CPU copy\n' >/dev/tty1
+$bb timeout -k 3 30 /sv/glcheck
+echo "SV GL status=$?"
+$bb timeout -k 3 35 /sv/vkcheck
+echo "SV VK status=$?"
+finish

@@ -1,0 +1,61 @@
+import subprocess as sp,pathlib,os,time,sys,uuid,json,threading,ctypes
+from pathlib import Path
+r=Path(__file__).resolve().parents[1]
+q=r/'.work/qemu'
+gpu,mb,mode=sys.argv[1:4]; mb=int(mb)
+wd=r/'.work'/('try-'+uuid.uuid4().hex[:10]);wd.mkdir()
+print(wd,flush=True); os.chdir(wd)
+sec=-1 if mode=='probe' and os.getenv('SV_ALL') else 3
+with open('seed.raw','xb') as f:
+    f.seek(64*2**20); f.write(f'SandVisor offline scratch v1 62af8f17 {mode} {sec} {mb}'.encode().ljust(512,b'\0'))
+sp.run([q/'qemu-img.exe','convert','-f','raw','-O','qcow2','seed.raw','vm.qcow2'],check=True)
+sp.run([q/'qemu-img.exe','resize','vm.qcow2','1G'],check=True)
+Path('seed.raw').unlink()
+card={'std':f'VGA,vgamem_mb={mb}','qxl':f'qxl-vga,ram_size_mb=64,vgamem_mb=16,vram_size_mb=32,vram64_size_mb={mb}','virt':f'virtio-vga,max_hostmem={mb}M'}[gpu]
+args=[q/'qemu-system-x86_64.exe','-L',q/'share','-name','SandVisor probe','-accel',sys.argv[4] if len(sys.argv)>4 else 'whpx','-machine','q35','-m','384','-smp','1','-nodefaults','-device',card,'-nic','none','-boot','order=d,menu=on','-drive','file=vm.qcow2,format=qcow2,if=none,id=system','-device','ide-hd,drive=system,bus=ide.0','-drive',f'file={r}/media/SandVisor-Linux.iso,if=none,id=cd,media=cdrom,format=raw,readonly=on','-device','ide-cd,drive=cd,bus=ide.1','-display','none','-qmp','stdio','-serial','file:out.log','-no-reboot']
+if os.getenv('SV_FROM_DISK'):
+    import struct
+    key=uuid.uuid4().hex
+    with open('disk.raw','xb') as fp:
+        fp.write((r/'media/SandVisor-Linux.iso').read_bytes())
+        fp.seek(512);fp.write(bytes(8));fp.seek(478)
+        fp.write(bytes([0,254,255,255,0x83,254,255,255])+struct.pack('<II',131072,2097152-131072))
+        fp.seek(64*2**20);fp.write(('SVNEW01:'+key).encode().ljust(512,b'\0'))
+    sp.run([q/'qemu-img.exe','convert','-f','raw','-O','qcow2','disk.raw','diskboot.qcow2'],check=True)
+    Path('disk.raw').unlink()
+    sp.run([q/'qemu-img.exe','resize','diskboot.qcow2','1G'],check=True)
+    i=args.index('-drive'); j=args.index('-display')
+    args[i:j]=['-drive','file=diskboot.qcow2,format=qcow2,if=none,id=system','-device','ide-hd,drive=system,bus=ide.0']
+    args[args.index('-boot')+1]='order=c'
+    args+=['-fw_cfg',f'name=opt/sandvisor/lab,string={key}']
+    Path('key.txt').write_text(key)
+if len(sys.argv)>5:
+    import bz2
+    Path('vars.fd').write_bytes(bz2.decompress((r/'.work/edk2-102-vars.bz2').read_bytes()))
+    args+=['-drive',f'if=pflash,unit=0,format=raw,file={q}/share/edk2-x86_64-code.fd,readonly=on','-drive','if=pflash,unit=1,format=raw,file=vars.fd']
+t0=time.monotonic()
+with open('stderr.txt','wb') as err:
+    p=sp.Popen(args,stdin=sp.PIPE,stdout=sp.PIPE,stderr=err,text=True,creationflags=sp.CREATE_NO_WINDOW)
+def send(cmd,**arg):
+    p.stdin.write(json.dumps(dict(execute=cmd,arguments=arg))+'\n');p.stdin.flush()
+def read():
+    with open('qmp.log','w') as out:
+        for l in p.stdout:
+            print(l.strip(),file=out,flush=True)
+            if '"QMP"' in l:send('qmp_capabilities')
+threading.Thread(target=read,daemon=True).start()
+n=0;done=False;fired=False
+while p.poll()==None:
+    dt=time.monotonic()-t0
+    if Path('out.log').exists():
+        data=Path('out.log').read_text(errors='replace')
+        if len(data)>n:print(round(dt,2),data[n:][-1700:],flush=True);n=len(data)
+        if 'SV DRAW' in data and not done:send('screendump',filename='frame.ppm');done=True
+    if dt>15 and not fired: send('screendump',filename='timeout.ppm');fired=True
+    if mode=='shell' and dt>18 and not done:send('system_powerdown');done=True
+    if dt>380 or (mode=='shell' and dt>28):
+        try:send('quit');p.wait(6)
+        except: p.kill();p.wait()
+        break
+    time.sleep(0.06)
+print('exit',p.returncode,'stderr',Path('stderr.txt').read_text(errors='replace')[-1500:],'qmp',Path('qmp.log').read_text()[-600:])

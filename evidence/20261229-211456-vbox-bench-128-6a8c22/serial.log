@@ -1,0 +1,23 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=15ad device=0405 bar1=134217728 bar2=2097152
+SV READY uptime_ms=4767.08 kernel=7.3.9-0-virt total_kib=349216 available_kib=235412 cpus=1
+SV DRIVER name=vmwgfx
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=419.433 mpix_s=183.104
+SV STORAGE mib=64 write_mibs=154.21 read_verify_mibs=210.82 errors=0
+SV TICK seconds=5.0 rounds=378 errors=0 available_kib=217800
+SV TICK seconds=10.0 rounds=765 errors=0 available_kib=217800
+SV TICK seconds=15.0 rounds=1150 errors=0 available_kib=218756
+SV TICK seconds=20.0 rounds=1538 errors=0 available_kib=219052
+SV TICK seconds=25.0 rounds=1928 errors=0 available_kib=219108
+SV TICK seconds=30.0 rounds=2305 errors=0 available_kib=219108
+SV TICK seconds=35.0 rounds=2683 errors=0 available_kib=219108
+SV TICK seconds=40.0 rounds=3068 errors=0 available_kib=219108
+SV TICK seconds=45.0 rounds=3447 errors=0 available_kib=219108
+SV TICK seconds=50.0 rounds=3833 errors=0 available_kib=219108
+SV TICK seconds=55.0 rounds=4212 errors=0 available_kib=219108
+SV TICK seconds=60.0 rounds=4597 errors=0 available_kib=219108
+SV STRESS seconds=60.014 rounds=4597 errors=0
+SV COMPLETE rc=0
+[   70.137377] reboot: Power down

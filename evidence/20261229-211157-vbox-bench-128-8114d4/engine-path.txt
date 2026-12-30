@@ -1,0 +1,17 @@
+00:00:02.509388 Using execution engine 1
+00:00:03.283427   VRamSize              <integer> = 0x0000000008000000 (134 217 728, 128.0 MiB)
+00:00:03.283597 HM: HMR3Init: Attempting fall back to NEM: VT-x is not available
+00:00:03.611545 NEM: WHvCapabilityCodeHypervisorPresent is TRUE, so this might work...
+00:00:03.619967 NEM: NEMR3Init: Snail execution mode is active!
+00:00:03.674906 GIM: Using provider 'KVM' (Implementation version: 0)
+00:00:11.711456 GIM: KVM: VCPU  0: Enabled system-time struct. at 0x0000000015603000 - u32TscScale=0xbe77c926 i8TscShift=-1 uVersion=2 fFlags=0x1 uTsc=0x3cb8ef9db uVirtNanoTS=0x1696d5c23 TscKHz=2688116
+00:00:11.943921 GIM: KVM: Enabled wall-clock struct. at 0x0000000015602000 - u32Sec=1798578737 u32Nano=394184053 uVersion=2
+00:00:16.020742 VMSVGA: 3D disabled, but command 1115 will be processed
+00:00:16.020908 VMSVGA: 3D disabled, but command 1115 will be processed
+00:00:16.020974 VMSVGA: 3D disabled, but command 1115 will be processed
+00:00:16.020987 VMSVGA: 3D disabled, but command 1115 will be processed
+00:00:16.021010 VMSVGA: 3D disabled, but command 1115 will be processed
+00:00:16.021021 VMSVGA: 3D disabled, but command 1135 will be processed
+00:00:16.021106 VMSVGA: 3D disabled, but command 1097 will be processed
+00:00:16.021187 VMSVGA: 3D disabled, but command 1099 will be processed
+00:01:21.794385 GIM: KVM: Resetting MSRs

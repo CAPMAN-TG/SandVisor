@@ -1,0 +1,319 @@
+<Window x:Class="SandVisor.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:SandVisor.Desktop"
+        Style="{StaticResource {x:Type Window}}" Title="SandVisor" Width="1190" Height="820" MinWidth="900" MinHeight="568"
+        WindowStartupLocation="CenterScreen" Icon="SandVisor.ico" WindowStyle="SingleBorderWindow"
+        Loaded="OnLoaded" Closing="OnClosing" PreviewKeyDown="KeyDownView" PreviewKeyUp="KeyUpView" Deactivated="DeactivateView">
+    <Grid x:Name="Shell" Background="{StaticResource Paper}">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="242"/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <Border x:Name="Sidebar" Background="{StaticResource Rail}">
+            <Grid Margin="16,24,16,15">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/><RowDefinition/>
+                    <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal" Margin="7,0,0,27">
+                    <Viewbox Width="34" Height="34" VerticalAlignment="Center">
+                        <Canvas Width="32" Height="32">
+                            <Path Fill="#5DE5C8" Data="M 2 10 L 16 2 L 30 10 L 16 18 Z"/>
+                            <Path Fill="White" Data="M 2 15 L 16 23 L 30 15 L 30 21 L 16 29 L 2 21 Z"/>
+                        </Canvas>
+                    </Viewbox>
+                    <TextBlock VerticalAlignment="Center" Foreground="White" FontWeight="SemiBold" FontSize="23" Text="SandVisor" Margin="10,-2,0,0"/>
+                </StackPanel>
+                <Button x:Name="NewBtn" Grid.Row="1" Click="NewMachine" Background="{StaticResource Mint}" BorderBrush="{StaticResource Mint}"
+                        Foreground="#0C2B36" MinHeight="42" ToolTip="Create a virtual machine (Ctrl+N)">
+                    <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icon}" Text="&#xE710;" FontSize="15"/><TextBlock Text="New machine" Margin="9,0,0,0"/></StackPanel>
+                </Button>
+                <DockPanel Grid.Row="2" Margin="9,24,4,8">
+                    <Button DockPanel.Dock="Right" Style="{StaticResource Slab}" Click="Reload" Padding="6" ToolTip="Refresh library (F5)" AutomationProperties.Name="Refresh library">
+                        <TextBlock Style="{StaticResource Icon}" Text="&#xE72C;" FontSize="13"/>
+                    </Button>
+                    <TextBlock x:Name="LibraryLabel" Text="MACHINES" FontSize="11" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="#9AAFC9"/>
+                </DockPanel>
+                <ListBox x:Name="MachineList" Grid.Row="3" SelectionChanged="ChooseVm" Background="Transparent" BorderThickness="0"
+                         ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto"
+                         AutomationProperties.Name="Virtual machines" Foreground="White">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem">
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                            <Setter Property="Margin" Value="0,0,0,5"/><Setter Property="Cursor" Value="Hand"/>
+                            <Setter Property="Template"><Setter.Value>
+                                <ControlTemplate TargetType="ListBoxItem">
+                                    <Border x:Name="bg" Background="Transparent" CornerRadius="9" Padding="10,12">
+                                        <ContentPresenter/>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="bg" Property="Background" Value="#1F314B"/></Trigger>
+                                        <Trigger Property="IsSelected" Value="True"><Setter TargetName="bg" Property="Background" Value="#293D56"/></Trigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Setter.Value></Setter>
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions><ColumnDefinition Width="40"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                                <Border Height="32" Width="32" CornerRadius="7" Background="#394F69" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                    <TextBlock Style="{StaticResource Icon}" Foreground="#A1F7E0" Text="&#xE7F4;" FontSize="17"/>
+                                </Border>
+                                <StackPanel Grid.Column="1">
+                                    <TextBlock Text="{Binding Name}" Foreground="White" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                                    <StackPanel Orientation="Horizontal" Margin="0,4,0,0">
+                                        <Ellipse Width="6" Height="6" Fill="{Binding Dot}" Margin="0,0,6,0"/>
+                                        <TextBlock Text="{Binding Status}" Foreground="#C0CDDE" FontSize="12"/>
+                                    </StackPanel>
+                                </StackPanel>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+                <Button Grid.Row="4" x:Name="TrashBtn" Click="ShowDeleted" Style="{StaticResource Slab}" Margin="0,8,0,14">
+                    <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icon}" Text="&#xE74D;" FontSize="15"/><TextBlock x:Name="TrashLabel" Text="Recently deleted" Margin="10,0,0,0" FontSize="13"/></StackPanel>
+                </Button>
+                <Border Grid.Row="5" BorderBrush="#2B3D57" BorderThickness="0,1,0,0" Padding="10,17,10,6">
+                    <StackPanel>
+                        <TextBlock FontWeight="SemiBold" FontSize="11" Foreground="#9AAFC9" Text="THIS PC"/>
+                        <TextBlock x:Name="HostLabel" Text="Local host" Foreground="#F2F6FB" TextTrimming="CharacterEllipsis" FontSize="13" Margin="0,8,0,4" FontWeight="SemiBold"/>
+                        <TextBlock x:Name="HostRam" Foreground="#B8C7DA" FontSize="12"/>
+                        <Grid Height="5" Margin="0,9,0,12" x:Name="RamMeter">
+                            <Border CornerRadius="2.5" Background="#3B4E67"/>
+                            <Border x:Name="RamFill" HorizontalAlignment="Left" CornerRadius="2.5" Background="{StaticResource Mint}"/>
+                        </Grid>
+                        <StackPanel Orientation="Horizontal">
+                            <Ellipse Width="7" Height="7" Fill="{StaticResource Mint}" x:Name="WhpxDot"/>
+                            <TextBlock x:Name="WhpxLabel" Margin="7,0,0,0" Foreground="#CAD6E3" FontSize="12" Text="Checking acceleration"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+        <Grid Grid.Column="1" Margin="30,25,30,18" x:Name="WorkArea">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                <RowDefinition/><RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid x:Name="Header">
+                <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <StackPanel>
+                    <DockPanel LastChildFill="True">
+                        <TextBlock x:Name="TitleText" FontSize="28" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    </DockPanel>
+                    <StackPanel Orientation="Horizontal" Margin="1,7,0,0">
+                        <Ellipse Width="8" Height="8" Fill="#95A2B1" x:Name="StateDot"/>
+                        <TextBlock x:Name="StateText" Margin="7,0,0,0" FontSize="13" FontWeight="SemiBold" Foreground="{StaticResource Sub}"/>
+                        <TextBlock Text="  ·  " Foreground="#A1ADBE"/>
+                        <TextBlock x:Name="VmType" Style="{StaticResource Subtle}" TextWrapping="NoWrap"/>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button x:Name="EditBtn" Click="EditMachine" Margin="0,0,8,0">
+                        <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icon}" Text="&#xE713;"/><TextBlock Text="Settings" Margin="8,0,0,0"/></StackPanel>
+                    </Button>
+                    <Button x:Name="PauseBtn" Click="TogglePause" Margin="0,0,8,0" Content="Pause" Visibility="Collapsed"/>
+                    <Button x:Name="RunBtn" Click="PowerButton" Style="{StaticResource Primary}" MinWidth="116">
+                        <StackPanel Orientation="Horizontal"><TextBlock x:Name="RunIcon" Style="{StaticResource Icon}" Text="&#xE768;"/><TextBlock x:Name="RunText" Text="Start" Margin="8,0,0,0"/></StackPanel>
+                    </Button>
+                    <Button x:Name="MoreBtn" Style="{StaticResource Ghost}" Click="ShowActions" Width="38" Height="38" Margin="6,0,0,0" ToolTip="More actions" AutomationProperties.Name="More actions">
+                        <TextBlock Style="{StaticResource Icon}" Text="&#xE712;"/>
+                        <Button.ContextMenu><ContextMenu>
+                            <MenuItem x:Name="ShowDir" Header="Open machine folder" Click="OpenFolder"/>
+                            <MenuItem x:Name="EjectItem" Header="Eject ISO" Click="Eject"/>
+                            <MenuItem x:Name="ResetItem" Header="Restart immediately…" Click="ResetGuest"/>
+                            <MenuItem x:Name="OffItem" Header="Force power off…" Click="ForceOff"/>
+                            <Separator/>
+                            <MenuItem x:Name="DeleteItem" Header="Delete machine…" Foreground="#B53B41" Click="DeleteMachine"/>
+                        </ContextMenu></Button.ContextMenu>
+                    </Button>
+                </StackPanel>
+            </Grid>
+            <Border x:Name="NoticeBox" Grid.Row="1" Padding="12,9" Background="#FFF1D7" CornerRadius="7" Margin="0,14,0,0" Visibility="Collapsed">
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Style="{StaticResource Ghost}" Click="HideNote" Padding="4,1" MinHeight="18" Content="Dismiss"/>
+                    <TextBlock x:Name="NoticeText" VerticalAlignment="Center" Foreground="#794C11" TextWrapping="Wrap" FontSize="13" Margin="0,0,8,0"/>
+                </DockPanel>
+            </Border>
+            <Border x:Name="Tabs" Grid.Row="2" Margin="0,17,0,18" BorderThickness="0,0,0,1" BorderBrush="{StaticResource Stroke}">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Right" x:Name="Uptime" FontSize="12" Foreground="{StaticResource Sub}" VerticalAlignment="Center" Margin="4,0,0,4"/>
+                    <StackPanel Orientation="Horizontal">
+                        <RadioButton Style="{StaticResource Tab}" x:Name="OverviewTab" Content="Overview" IsChecked="True" Checked="TabChanged"/>
+                        <RadioButton Style="{StaticResource Tab}" x:Name="ConsoleTab" Content="Console" Checked="TabChanged"/>
+                        <RadioButton Style="{StaticResource Tab}" x:Name="SnapTab" Content="Snapshots" Checked="TabChanged"/>
+                        <RadioButton Style="{StaticResource Tab}" x:Name="ActivityTab" Content="Activity" Checked="TabChanged"/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+            <ScrollViewer x:Name="Overview" Grid.Row="3" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <StackPanel Margin="0,0,4,4">
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="1.24*"/><ColumnDefinition Width="16"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                        <Border Style="{StaticResource Card}" Padding="0" BorderThickness="0" Background="#122137" Height="302">
+                            <Grid>
+                                <Grid.RowDefinitions><RowDefinition Height="46"/><RowDefinition/><RowDefinition Height="50"/></Grid.RowDefinitions>
+                                <DockPanel Margin="17,0,17,0">
+                                    <TextBlock x:Name="PreviewMeta" DockPanel.Dock="Right" FontSize="12" Foreground="#A6BCD5" VerticalAlignment="Center"/>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Style="{StaticResource Icon}" Text="&#xE756;" Foreground="#B3C9DF" Margin="0,0,9,0"/>
+                                        <TextBlock Text="Guest display" FontWeight="SemiBold" Foreground="White" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </DockPanel>
+                                <Border Grid.Row="1" Background="#080F1A" Cursor="Hand" MouseLeftButtonDown="OpenConsole">
+                                    <Grid>
+                                        <Image x:Name="Preview" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                                        <StackPanel x:Name="NoPreview" VerticalAlignment="Center" HorizontalAlignment="Center">
+                                            <Viewbox Width="84" Margin="0,0,0,13">
+                                                <Canvas Width="96" Height="76">
+                                                    <Path Stroke="#314864" StrokeThickness="1.6" Fill="#122339" Data="M 5 44 L48 21 L91 44 L91 53 L48 76 L5 53 Z"/>
+                                                    <Path Stroke="#53778A" StrokeThickness="1.6" Fill="#1A364C" Data="M 5 33 L48 10 L91 33 L91 42 L48 65 L5 42 Z"/>
+                                                    <Path Stroke="#77CDBE" StrokeThickness="1.6" Fill="#214B5D" Data="M 5 24 L48 1 L91 24 L91 33 L48 56 L5 33 Z"/>
+                                                    <Path Stroke="#77CDBE" StrokeThickness="1.6" Data="M5 24 L48 47 L91 24 M48 47 L48 56"/>
+                                                </Canvas>
+                                            </Viewbox>
+                                            <TextBlock x:Name="DisplayMessage" Foreground="#C1D1E6" FontSize="13" HorizontalAlignment="Center" Text="Start to see the guest display"/>
+                                        </StackPanel>
+                                    </Grid>
+                                </Border>
+                                <DockPanel Grid.Row="2" Margin="16,0,10,0">
+                                    <Button DockPanel.Dock="Right" Style="{StaticResource Ghost}" Foreground="#78E8D2" Click="ConsoleButton" x:Name="OpenViewBtn">
+                                        <StackPanel Orientation="Horizontal"><TextBlock Text="Open console" FontSize="13"/><TextBlock Style="{StaticResource Icon}" FontSize="12" Text="&#xE8A7;" Margin="9,0,0,0"/></StackPanel>
+                                    </Button>
+                                    <TextBlock x:Name="FrameLabel" FontSize="12" Foreground="#B8CCE2" VerticalAlignment="Center"/>
+                                </DockPanel>
+                            </Grid>
+                        </Border>
+                        <Border Grid.Column="2" Style="{StaticResource Card}" Height="302">
+                            <Grid>
+                                <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+                                <TextBlock Style="{StaticResource Section}" Text="Virtual hardware" Margin="0,0,0,10"/>
+                                <UniformGrid x:Name="Hardware" Grid.Row="1" Columns="1" Rows="7"/>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                    <DockPanel Margin="0,22,0,12">
+                        <TextBlock DockPanel.Dock="Right" x:Name="ChartMeta" Style="{StaticResource Subtle}" VerticalAlignment="Center"/>
+                        <TextBlock Style="{StaticResource Section}" Text="Resource usage"/>
+                    </DockPanel>
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="12"/><ColumnDefinition/><ColumnDefinition Width="12"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <Border Style="{StaticResource Card}" Height="142" Padding="15,13">
+                            <StackPanel>
+                                <TextBlock Style="{StaticResource Subtle}" Text="Host CPU"/>
+                                <TextBlock x:Name="CpuText" Text="—" FontSize="23" FontWeight="SemiBold" Margin="0,2,0,7"/>
+                                <local:Trace x:Name="CpuTrace" Height="48" Line="#088A77"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Grid.Column="2" Style="{StaticResource Card}" Height="142" Padding="15,13">
+                            <StackPanel>
+                                <TextBlock Style="{StaticResource Subtle}" Text="Resident memory"/>
+                                <TextBlock x:Name="MemoryText" Text="—" FontSize="23" FontWeight="SemiBold" Margin="0,2,0,7"/>
+                                <local:Trace x:Name="MemTrace" Height="48" Line="#5373CE"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Grid.Column="4" Style="{StaticResource Card}" Height="142" Padding="15,13">
+                            <StackPanel>
+                                <TextBlock Style="{StaticResource Subtle}" Text="Disk throughput"/>
+                                <TextBlock x:Name="DiskText" Text="—" FontSize="23" FontWeight="SemiBold" Margin="0,2,0,7"/>
+                                <local:Trace x:Name="DiskTrace" Height="48" Line="#BB7427"/>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+                    <Border Style="{StaticResource Card}" Margin="0,16,0,0" Padding="15,10">
+                        <DockPanel>
+                            <Button DockPanel.Dock="Right" x:Name="MediaButton" Style="{StaticResource Ghost}" Click="EditMachine" Foreground="{StaticResource Accent}" Content="Manage"/>
+                            <TextBlock DockPanel.Dock="Left" Style="{StaticResource Icon}" Text="&#xE958;" Foreground="#64778B" Margin="0,0,12,0"/>
+                            <StackPanel VerticalAlignment="Center">
+                                <TextBlock x:Name="DiskName" FontWeight="SemiBold" FontSize="13" TextTrimming="CharacterEllipsis"/>
+                                <TextBlock x:Name="DiskDetail" Foreground="{StaticResource Sub}" FontSize="12" TextTrimming="CharacterEllipsis" Margin="0,2,0,0"/>
+                            </StackPanel>
+                        </DockPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+            <Grid x:Name="ConsolePanel" Grid.Row="3" Visibility="Collapsed">
+                <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                <Border Background="#070E19" CornerRadius="8" x:Name="Screen" Focusable="True" ClipToBounds="True"
+                        MouseMove="PointerMove" MouseDown="PointerDown" MouseUp="PointerUp" MouseWheel="PointerWheel"
+                        LostKeyboardFocus="LeaveScreen" AutomationProperties.Name="Guest keyboard and pointer">
+                    <Grid>
+                        <Image x:Name="ScreenImage" Stretch="Uniform" RenderOptions.BitmapScalingMode="LowQuality"/>
+                        <StackPanel x:Name="StoppedConsole" HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <TextBlock Style="{StaticResource Icon}" Text="&#xE7F4;" FontSize="32" Foreground="#7894AB"/>
+                            <TextBlock Foreground="White" Text="The console is offline" FontWeight="SemiBold" FontSize="18" Margin="0,12,0,5" HorizontalAlignment="Center"/>
+                            <TextBlock Foreground="#BCD2E3" Text="Start this virtual machine to connect." HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+                <DockPanel Grid.Row="1" Margin="0,12,0,0" x:Name="ConsoleBar">
+                    <Button DockPanel.Dock="Right" Click="ToggleFull" x:Name="FullBtn" ToolTip="Fullscreen (F11)" AutomationProperties.Name="Fullscreen">
+                        <TextBlock Style="{StaticResource Icon}" Text="&#xE740;"/>
+                    </Button>
+                    <Button DockPanel.Dock="Right" x:Name="SizeBtn" Margin="0,0,8,0" Click="SizeMenu" Content="Resize" ToolTip="Send a display size request to a compatible guest">
+                        <Button.ContextMenu><ContextMenu>
+                            <MenuItem Header="Fit window" Click="FitScreen" IsCheckable="True" IsChecked="True" x:Name="FitItem"/>
+                            <Separator/>
+                            <MenuItem Header="Request 800 × 600" Tag="800 600" Click="RequestSize"/>
+                            <MenuItem Header="Request 1024 × 768" Tag="1024 768" Click="RequestSize"/>
+                            <MenuItem Header="Request 1280 × 720" Tag="1280 720" Click="RequestSize"/>
+                            <MenuItem Header="Request 1440 × 900" Tag="1440 900" Click="RequestSize"/>
+                            <MenuItem Header="Request 1920 × 1080" Tag="1920 1080" Click="RequestSize"/>
+                        </ContextMenu></Button.ContextMenu>
+                    </Button>
+                    <Button DockPanel.Dock="Right" Click="SendCad" x:Name="CadBtn" Margin="0,0,8,0" Content="Ctrl + Alt + Del" ToolTip="Send Ctrl + Alt + Delete to the guest"/>
+                    <Button DockPanel.Dock="Right" Click="CapturePreview" x:Name="CaptureBtn" Margin="0,0,8,0" ToolTip="Save this frame to the machine overview" AutomationProperties.Name="Save console preview">
+                        <TextBlock Style="{StaticResource Icon}" Text="&#xE722;"/>
+                    </Button>
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Name="ScreenSize" FontSize="13" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                        <TextBlock x:Name="InputHint" FontSize="12" Foreground="{StaticResource Sub}" TextTrimming="CharacterEllipsis" Margin="0,3,0,0" Text="F11 for fullscreen  ·  Right Ctrl to release input"/>
+                    </StackPanel>
+                </DockPanel>
+            </Grid>
+            <ScrollViewer x:Name="SnapshotsPanel" Grid.Row="3" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+                <StackPanel Margin="0,0,4,0">
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="Take a snapshot"/>
+                            <TextBlock Style="{StaticResource Subtle}" Margin="0,6,0,14" Text="Save the disk, virtual hardware settings and firmware variables while powered off. Each snapshot uses a separate disk copy."/>
+                            <DockPanel>
+                                <Button x:Name="SnapBtn" Style="{StaticResource Primary}" DockPanel.Dock="Right" Click="TakeSnapshot" Content="Create snapshot" Margin="12,0,0,0"/>
+                                <TextBox x:Name="SnapshotName" MaxLength="64" AutomationProperties.Name="Snapshot name"/>
+                            </DockPanel>
+                            <TextBlock x:Name="SnapHelp" Style="{StaticResource Subtle}" Margin="0,10,0,0"/>
+                        </StackPanel>
+                    </Border>
+                    <TextBlock x:Name="SnapCount" Style="{StaticResource Section}" Margin="0,24,0,13"/>
+                    <StackPanel x:Name="SnapshotCards"/>
+                </StackPanel>
+            </ScrollViewer>
+            <Grid x:Name="ActivityPanel" Grid.Row="3" Visibility="Collapsed">
+                <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+                <Border Style="{StaticResource Card}" Padding="17,14">
+                    <UniformGrid x:Name="Details" Columns="3" Rows="2"/>
+                </Border>
+                <DockPanel Grid.Row="1" Margin="0,11,0,10">
+                    <Button DockPanel.Dock="Right" Style="{StaticResource Ghost}" Click="OpenFolder" Content="Open folder"/>
+                    <ComboBox x:Name="LogChoice" DockPanel.Dock="Right" Width="160" SelectionChanged="ChangeLog" SelectedIndex="0" Margin="0,0,8,0" AutomationProperties.Name="Log">
+                        <ComboBoxItem Content="Serial output"/><ComboBoxItem Content="Engine log"/>
+                    </ComboBox>
+                    <TextBlock Text="Latest session" Style="{StaticResource Section}" VerticalAlignment="Center"/>
+                </DockPanel>
+                <Border Grid.Row="2" CornerRadius="9" Background="#101C2D" Padding="14,13">
+                    <TextBox x:Name="LogBody" FontFamily="Cascadia Mono, Consolas" FontSize="13" IsReadOnly="True"
+                             VerticalContentAlignment="Top" Background="Transparent" Foreground="#CBE1F0" BorderBrush="Transparent"
+                             TextWrapping="NoWrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"/>
+                </Border>
+            </Grid>
+            <StackPanel Grid.Row="3" x:Name="EmptyPanel" Visibility="Collapsed" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border Width="68" Height="68" Background="#D8EEE9" CornerRadius="20">
+                    <TextBlock Style="{StaticResource Icon}" Foreground="{StaticResource Accent}" FontSize="30" Text="&#xE7F4;"/>
+                </Border>
+                <TextBlock x:Name="EmptyTitle" FontSize="26" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,20,0,8"/>
+                <TextBlock x:Name="EmptyDescription" Style="{StaticResource Subtle}" TextAlignment="Center" MaxWidth="395" FontSize="14"/>
+                <Button x:Name="EmptyAction" Margin="0,22,0,0" HorizontalAlignment="Center" Style="{StaticResource Primary}" Click="EmptyClick"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

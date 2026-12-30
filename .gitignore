@@ -1,0 +1,25 @@
+# Local runtime state, downloaded components and build output
+.work/
+.locks/
+dist/
+*.zip
+runtime/
+media/*.iso
+machines/
+recycle/
+out/
+app/
+**/bin/
+**/obj/
+__pycache__/
+*.user
+
+# Editors and local tooling
+.vs/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.log
+!evidence/**/*.log

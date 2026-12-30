@@ -1,0 +1,24 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV READY uptime_ms=2971.40 kernel=7.3.9-0-virt total_kib=349144 available_kib=256992 cpus=1
+SV DRIVER name=qxl
+SV QXL surface_bytes=4194304 errors=0
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=827.873 mpix_s=92.768
+SV STORAGE mib=64 write_mibs=148.24 read_verify_mibs=285.11 errors=0
+SV TICK seconds=5.0 rounds=660 errors=0 available_kib=239728
+SV TICK seconds=10.0 rounds=1311 errors=0 available_kib=239728
+SV TICK seconds=15.0 rounds=1959 errors=0 available_kib=241464
+SV TICK seconds=20.0 rounds=2608 errors=0 available_kib=241508
+SV TICK seconds=25.0 rounds=3256 errors=0 available_kib=241508
+SV TICK seconds=30.0 rounds=3928 errors=0 available_kib=241508
+SV TICK seconds=35.0 rounds=4614 errors=0 available_kib=241508
+SV TICK seconds=40.0 rounds=5264 errors=0 available_kib=241508
+SV TICK seconds=45.0 rounds=5919 errors=0 available_kib=241508
+SV TICK seconds=50.0 rounds=6586 errors=0 available_kib=241508
+SV TICK seconds=55.0 rounds=7257 errors=0 available_kib=241508
+SV TICK seconds=60.0 rounds=7919 errors=0 available_kib=241508
+SV STRESS seconds=60.010 rounds=7919 errors=0
+SV COMPLETE rc=0
+[   68.872252] reboot: Power down

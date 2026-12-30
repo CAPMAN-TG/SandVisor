@@ -1,0 +1,12 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV BAR index=4 bytes=134217728 covered=134217728 stride_bytes=4 errors=0 elapsed_ms=8192.97 last=751af714
+SV READY uptime_ms=11190.58 kernel=7.3.9-0-virt total_kib=349144 available_kib=258220 cpus=1
+SV DRIVER name=qxl
+SV QXL surface_bytes=4194304 errors=0
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=757.077 mpix_s=101.443
+SV COMPLETE rc=0
+[   16.210147] reboot: Power down

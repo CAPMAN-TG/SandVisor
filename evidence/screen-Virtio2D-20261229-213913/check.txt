@@ -1,0 +1,5 @@
+Initial screen 1280x800 version=165 ext=True
+After typing version=228 error=
+Requested 800x600 actual 800x600
+Requested 1280x720 actual 1280x720
+PASS

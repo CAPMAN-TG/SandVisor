@@ -1,0 +1,516 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV BAR index=4 bytes=134217728 covered=134217728 stride_bytes=4 errors=0 elapsed_ms=7869.50 last=751af714
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/button.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/evdev.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_panel_orientation_quirks.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/i2c-core.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/ttm.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/syscopyarea.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/sysfillrect.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/sysimgblt.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/fb_sys_fops.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/fb.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_kms_helper.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_ttm_helper.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_client_lib.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/vmwgfx.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_vram_helper.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/vboxvideo.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_shmem_helper.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/bochs.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/virtio_dma_buf.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/virtio-gpu.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/drm_exec.ko
+invalid command 'insmod'
+kmod - Manage kernel modules: list, load, unload, etc
+Usage:
+	kmod [options] command [command_options]
+
+Options:
+	-V, --version     show version
+	-h, --help        show this help
+
+Commands:
+  help         show help message
+  list         list currently loaded modules
+  static-nodes output the static-node information installed with the currently running kernel
+
+kmod also handles gracefully if called from following symlinks:
+  lsmod        compat lsmod command
+  rmmod        compat rmmod command
+  insmod       compat insmod command
+  modinfo      compat modinfo command
+  modprobe     compat modprobe command
+  depmod       compat depmod command
+SV module_error=/sv/qxl.ko
+SV READY uptime_ms=10356.29 kernel=7.3.9-0-virt total_kib=349144 available_kib=276084 cpus=1
+DRM card: No such file or directory
+SV COMPLETE rc=1
+[   12.460259] reboot: Power down

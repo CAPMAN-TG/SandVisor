@@ -1,0 +1,3 @@
+C:\Users\user\LAPTOP-PROJECTS\SandVisor\runtime\qemu\qemu-system-x86_64.exe: warning: Ignoring request for interrupt vector 0
+Render server support was not enabled in virglrenderer
+failed to initialize venus rendererC:\Users\user\LAPTOP-PROJECTS\SandVisor\runtime\qemu\qemu-system-x86_64.exe: virgl could not be initialized: -1

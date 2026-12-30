@@ -1,0 +1,63 @@
+{
+  "order": "VSSVSVVS",
+  "seconds": 60,
+  "iso": "c82c6ae5d346facce8794c937e1f8770996c620c558158da5227dd88d5c6d5b4",
+  "runs": [
+    {
+      "engine": "V",
+      "code": 0,
+      "path": "20261229-211456-vbox-bench-128-6a8c22",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-211628-bench-128-c512da",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-211741-bench-128-0ee395",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "V",
+      "code": 0,
+      "path": "20261229-211854-vbox-bench-128-871fc8",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-212026-bench-128-b11697",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "V",
+      "code": 0,
+      "path": "20261229-212141-vbox-bench-128-5742a7",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "V",
+      "code": 0,
+      "path": "20261229-212313-vbox-bench-128-3904bc",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    },
+    {
+      "engine": "S",
+      "code": 0,
+      "path": "20261229-212447-bench-128-6fc4c9",
+      "different_channels": 0,
+      "rgb_sha256": "5c912fcba67d80f074be0b4733c9f441808d8daabeaf6dff6536ed8642caa709"
+    }
+  ]
+}

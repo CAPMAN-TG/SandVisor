@@ -1,0 +1,226 @@
+{
+  "Platform": "VirtualBox",
+  "Engine": "7.2.24r175303",
+  "Id": "b2c67b74-8d61-4fab-a146-ae7f12ac00bc",
+  "Accounting": "VBoxHeadless tree",
+  "Settings": {
+    "Cpu": 1,
+    "Memory": 384,
+    "Video": 128,
+    "Graphics": "VMSVGA",
+    "Firmware": "Bios",
+    "Network": "Offline",
+    "DiskGiB": 1
+  },
+  "ReadySeconds": null,
+  "TotalSeconds": 7.195294200006174,
+  "StartFreeMiB": 1669,
+  "StartCommitMiB": 5221,
+  "Samples": [
+    {
+      "Seconds": 0.01279370000702329,
+      "CpuPercent": 8.723601678628894,
+      "Resident": 1728512,
+      "Private": 1753088,
+      "Processes": [
+        54740
+      ],
+      "HostAvailable": 1665,
+      "CommitFree": 5214,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 0.5397676999855321,
+      "CpuPercent": 5.718295128916702,
+      "Resident": 24330240,
+      "Private": 16994304,
+      "Processes": [
+        54740
+      ],
+      "HostAvailable": 1651,
+      "CommitFree": 5205,
+      "Threads": 1,
+      "State": "running"
+    },
+    {
+      "Seconds": 1.057590499985963,
+      "CpuPercent": 3.0174414877033215,
+      "Resident": 26652672,
+      "Private": 15974400,
+      "Processes": [
+        54740,
+        45376
+      ],
+      "HostAvailable": 1648,
+      "CommitFree": 5204,
+      "Threads": 3,
+      "State": "running"
+    },
+    {
+      "Seconds": 1.560166199982632,
+      "CpuPercent": 0.0,
+      "Resident": 29474816,
+      "Private": 25456640,
+      "Processes": [
+        54740,
+        45376
+      ],
+      "HostAvailable": 1667,
+      "CommitFree": 5206,
+      "Threads": 3,
+      "State": "running"
+    },
+    {
+      "Seconds": 2.1119097000046168,
+      "CpuPercent": 7.079829666945512,
+      "Resident": 21229568,
+      "Private": 14913536,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1651,
+      "CommitFree": 5183,
+      "Threads": 4,
+      "State": "running"
+    },
+    {
+      "Seconds": 2.6342969999823254,
+      "CpuPercent": 3.6320205882730905,
+      "Resident": 25022464,
+      "Private": 16072704,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1697,
+      "CommitFree": 5214,
+      "Threads": 4,
+      "State": "running"
+    },
+    {
+      "Seconds": 3.1803826999966986,
+      "CpuPercent": 5.1094151913429195,
+      "Resident": 24031232,
+      "Private": 15679488,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1675,
+      "CommitFree": 5199,
+      "Threads": 4,
+      "State": "running"
+    },
+    {
+      "Seconds": 3.6918353000073694,
+      "CpuPercent": 6.54648013451184,
+      "Resident": 24682496,
+      "Private": 10752000,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1676,
+      "CommitFree": 5215,
+      "Threads": 4,
+      "State": "running"
+    },
+    {
+      "Seconds": 4.1968310000083875,
+      "CpuPercent": 7.0721960036914595,
+      "Resident": 29097984,
+      "Private": 11603968,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1670,
+      "CommitFree": 5213,
+      "Threads": 6,
+      "State": "running"
+    },
+    {
+      "Seconds": 4.742447900003754,
+      "CpuPercent": 6.750222939056679,
+      "Resident": 31211520,
+      "Private": 13803520,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1670,
+      "CommitFree": 5215,
+      "Threads": 7,
+      "State": "running"
+    },
+    {
+      "Seconds": 5.259808200004045,
+      "CpuPercent": 6.471726349533198,
+      "Resident": 34738176,
+      "Private": 13955072,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1675,
+      "CommitFree": 5221,
+      "Threads": 7,
+      "State": "running"
+    },
+    {
+      "Seconds": 5.777909600001294,
+      "CpuPercent": 6.893300368320822,
+      "Resident": 34869248,
+      "Private": 16556032,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1683,
+      "CommitFree": 5237,
+      "Threads": 8,
+      "State": "running"
+    },
+    {
+      "Seconds": 6.290601099986816,
+      "CpuPercent": 6.748349501930758,
+      "Resident": 38313984,
+      "Private": 17764352,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1677,
+      "CommitFree": 5236,
+      "Threads": 8,
+      "State": "running"
+    },
+    {
+      "Seconds": 6.8423135000048205,
+      "CpuPercent": 1.6183380015167417,
+      "Resident": 36532224,
+      "Private": 15491072,
+      "Processes": [
+        54740,
+        45376,
+        41808
+      ],
+      "HostAvailable": 1675,
+      "CommitFree": 5231,
+      "Threads": 11,
+      "State": "running"
+    }
+  ],
+  "MediaSHA256": "c82c6ae5d346facce8794c937e1f8770996c620c558158da5227dd88d5c6d5b4"
+}

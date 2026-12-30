@@ -1,0 +1,14 @@
+[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001HBdsDxe: loading Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x1,0xFFFF,0x0)
+BdsDxe: starting Boot0002 "UEFI QEMU DVD-ROM QM00003 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x1,0xFFFF,0x0)
+  Booting `SandVisor Linux'
+
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV READY uptime_ms=2068.28 kernel=7.3.9-0-virt total_kib=343220 available_kib=252440 cpus=1
+SV DRIVER name=qxl
+SV QXL surface_bytes=4194304 errors=0
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=178.574 mpix_s=430.075
+SV STORAGE mib=64 write_mibs=237.23 read_verify_mibs=966.28 errors=0
+SV STRESS seconds=3.006 rounds=501 errors=0
+SV COMPLETE rc=0
+[    9.741588] reboot: Power down

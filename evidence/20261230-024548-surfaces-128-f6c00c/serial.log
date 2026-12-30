@@ -1,0 +1,16 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV READY uptime_ms=816.35 kernel=7.3.9-0-virt total_kib=349144 available_kib=254328 cpus=1
+SV GEM planned=8 bar_bytes=134217728
+SV TTM stage=before surface_bytes=3145728 primary_bytes=18956288
+SV TTM stage=mapped surface_bytes=120586240 primary_bytes=35889152
+SV GEM objects=8 allocation_bytes=134217728 pixel_bytes=134152192 checked_bytes=8224 stride_bytes=65536 errors=0
+SV TTM stage=verified surface_bytes=120586240 primary_bytes=35889152
+SV TTM stage=released surface_bytes=3145728 primary_bytes=19111936
+SV DRIVER name=qxl
+SV QXL surface_bytes=4194304 errors=0
+SV DRAW width=800 height=600 frames=160 dirty_ok=160 elapsed_ms=129.648 mpix_s=592.374
+SV COMPLETE rc=0
+[    5.331188] reboot: Power down

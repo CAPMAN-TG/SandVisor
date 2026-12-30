@@ -1,0 +1,17 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+boot: 
+
+Welcome to Alpine Linux 3.25
+Kernel 7.3.9-0-virt on x86_64 (/dev/ttyS0)
+
+localhost login: stocklogin
+8388608
+QEMU HARDDISK   
+emptydisk
+3.25.1
+/media/cdrom/apks
+ERROR: unable to select packages:
+  syslinux (no such package):
+    required by: world[syslinux]
+diskfailed

@@ -1,0 +1,119 @@
+<Window x:Class="SandVisor.Desktop.MachineDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Style="{StaticResource {x:Type Window}}" Title="New machine" Width="662" Height="790" MinHeight="490" MinWidth="542"
+    WindowStartupLocation="CenterOwner" ResizeMode="CanResize" ShowInTaskbar="False" Background="White">
+    <Grid Background="White">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <DockPanel Margin="26,20,26,4">
+            <Border DockPanel.Dock="Left" Background="#DDF4EF" CornerRadius="10" Width="44" Height="44" Margin="0,0,14,0">
+                <TextBlock Style="{StaticResource Icon}" FontSize="22" Text="&#xE7F4;" Foreground="{StaticResource Accent}"/>
+            </Border>
+            <StackPanel>
+                <TextBlock x:Name="Heading" FontSize="22" FontWeight="SemiBold" Text="New machine"/>
+                <TextBlock x:Name="HostInfo" Style="{StaticResource Subtle}"/>
+            </StackPanel>
+        </DockPanel>
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Margin="26,0,26,16">
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource Field}" Text="Machine name"/>
+                        <TextBox x:Name="NameInput" MaxLength="64" AutomationProperties.Name="Machine name"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource Field}" Text="Installation"/>
+                        <ComboBox x:Name="SourceChoice" SelectionChanged="SourceChanged" AutomationProperties.Name="Installation">
+                            <ComboBoxItem Content="Included Alpine Linux lab"/>
+                            <ComboBoxItem Content="Custom ISO or blank disk"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Grid>
+                <Border x:Name="LabCard" CornerRadius="8" Padding="13,11" Background="#EDF7F5" Margin="0,14,0,0">
+                    <TextBlock Text="On first boot, install a minimal Alpine Linux system on the new disk. It runs an offline root shell with persistent storage." FontSize="13" TextWrapping="Wrap" Foreground="#24574E"/>
+                </Border>
+                <StackPanel x:Name="Optical">
+                    <TextBlock Style="{StaticResource Field}" Text="Installation media"/>
+                    <DockPanel>
+                        <Button DockPanel.Dock="Right" Content="Browse…" Click="PickIso" MinHeight="34" Margin="9,0,0,0"/>
+                        <Button DockPanel.Dock="Right" x:Name="RemoveIso" Style="{StaticResource Ghost}" Content="Eject" Click="ClearIso" Margin="4,0,0,0"/>
+                        <TextBox x:Name="IsoInput" IsReadOnly="True" MinHeight="34" AutomationProperties.Name="ISO file"/>
+                    </DockPanel>
+                    <CheckBox x:Name="BootFirst" Content="Boot from the ISO before the disk" FontSize="13" Margin="0,9,0,0"/>
+                </StackPanel>
+                <Border BorderBrush="{StaticResource Stroke}" BorderThickness="0,1,0,0" Margin="0,19,0,0" Padding="0,15,0,0">
+                    <DockPanel>
+                        <ComboBox x:Name="Preset" DockPanel.Dock="Right" Width="214" SelectedIndex="0" SelectionChanged="ProfileChanged" AutomationProperties.Name="Hardware preset">
+                            <ComboBoxItem Content="Custom hardware"/>
+                            <ComboBoxItem Content="Lightweight lab"/>
+                            <ComboBoxItem Content="Laptop  ·  Core Ultra"/>
+                            <ComboBoxItem Content="Desktop  ·  Ryzen"/>
+                        </ComboBox>
+                        <TextBlock Style="{StaticResource Section}" Text="Virtual hardware" VerticalAlignment="Center"/>
+                    </DockPanel>
+                </Border>
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource Field}" Text="Virtual CPUs"/>
+                        <ComboBox x:Name="CpuInput" SelectionChanged="AllocationChanged" AutomationProperties.Name="Virtual CPUs"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource Field}" Text="RAM (MiB)"/>
+                        <TextBox x:Name="MemoryInput" TextChanged="AllocationChanged" MaxLength="6" AutomationProperties.Name="RAM in MiB"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Style="{StaticResource Field}" Text="Disk (GiB)"/>
+                        <TextBox x:Name="DiskInput" TextChanged="AllocationChanged" MaxLength="4" AutomationProperties.Name="Disk in GiB"/>
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="StorageHint" Style="{StaticResource Subtle}" FontSize="12" Margin="0,7,0,0" Text="The qcow2 file grows as the guest writes data. RAM uses 64 MiB steps."/>
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource Field}" Text="Graphics adapter"/>
+                        <ComboBox x:Name="GraphicsInput" SelectionChanged="GpuChanged" AutomationProperties.Name="Graphics adapter">
+                            <ComboBoxItem Content="QXL  ·  2D surfaces"/>
+                            <ComboBoxItem Content="Standard VGA"/>
+                            <ComboBoxItem Content="VirtIO  ·  2D"/>
+                            <ComboBoxItem Content="QXL + VirGL  ·  Experimental"/>
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock x:Name="VideoTitle" Style="{StaticResource Field}" Text="Surface memory"/>
+                        <ComboBox x:Name="VideoInput" DisplayMemberPath="Label" SelectedValuePath="Value" SelectionChanged="AllocationChanged" AutomationProperties.Name="Graphics memory"/>
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="GraphicsHint" Style="{StaticResource Subtle}" FontSize="12" Margin="0,7,0,0"/>
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource Field}" Text="Firmware"/>
+                        <ComboBox x:Name="FirmwareInput" AutomationProperties.Name="Firmware">
+                            <ComboBoxItem Content="BIOS"/><ComboBoxItem Content="UEFI"/>
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource Field}" Text="Execution"/>
+                        <ComboBox x:Name="EngineInput" AutomationProperties.Name="Execution">
+                            <ComboBoxItem Content="WHPX"/><ComboBoxItem Content="TCG software"/>
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Style="{StaticResource Field}" Text="Network"/>
+                        <ComboBox x:Name="NetworkInput" AutomationProperties.Name="Network">
+                            <ComboBoxItem Content="Offline"/><ComboBoxItem Content="User-mode NAT"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="Capacity" Style="{StaticResource Subtle}" FontSize="12" Margin="0,12,0,0"/>
+            </StackPanel>
+        </ScrollViewer>
+        <Border Grid.Row="2" BorderBrush="{StaticResource Stroke}" BorderThickness="0,1,0,0" Background="{StaticResource Paper}" Padding="24,13">
+            <DockPanel>
+                <Button x:Name="SaveBtn" DockPanel.Dock="Right" Content="Create machine" Style="{StaticResource Primary}" IsDefault="True" Click="Save"/>
+                <Button DockPanel.Dock="Right" Margin="0,0,10,0" Style="{StaticResource Ghost}" Content="Cancel" IsCancel="True"/>
+                <TextBlock x:Name="ErrorText" VerticalAlignment="Center" Foreground="#A43C2D" FontSize="12" TextWrapping="Wrap" Margin="0,0,8,0"/>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

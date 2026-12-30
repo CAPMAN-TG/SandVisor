@@ -1,0 +1,301 @@
+00:00:04.577164   VRamSize              <integer> = 0x0000000008000000 (134 217 728, 128.0 MiB)
+00:00:04.577503 HM: HMR3Init: Attempting fall back to NEM: VT-x is not available
+00:00:04.981289 NEM:  info: Found optional import WinHvPlatform.dll!WHvQueryGpaRangeDirtyBitmap.
+00:00:04.981328 NEM:  info: Found optional import WinHvPlatform.dll!WHvResumePartitionTime.
+00:00:04.981337 NEM:  info: Found optional import WinHvPlatform.dll!WHvSuspendPartitionTime.
+00:00:04.981343 NEM:  info: Found optional import WinHvPlatform.dll!WHvRequestInterrupt.
+00:00:04.981350 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorXsaveState.
+00:00:04.981364 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorXsaveState.
+00:00:04.981371 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorState.
+00:00:04.981378 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorState.
+00:00:04.981384 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorInterruptControllerState.
+00:00:04.981390 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorInterruptControllerState.
+00:00:04.981396 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorInterruptControllerState2.
+00:00:04.981402 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorInterruptControllerState2.
+00:00:04.981415 NEM:  info: Found optional import vid.dll!VidGetHvPartitionId.
+00:00:04.981423 NEM:  info: Found optional import vid.dll!VidGetPartitionProperty.
+00:00:04.981768 NEM: WHvCapabilityCodeHypervisorPresent is TRUE, so this might work...
+00:00:04.981777 NEM: WHvCapabilityCodeExtendedVmExits      = 0x0000000000007fff
+00:00:04.981787 NEM:                           X64CpuidExit: 1
+00:00:04.981794 NEM:                             X64MsrExit: 1
+00:00:04.981800 NEM:                          ExceptionExit: 1
+00:00:04.981806 NEM:                           X64RdtscExit: 1
+00:00:04.981812 NEM:                     X64ApicSmiExitTrap: 1
+00:00:04.981818 NEM:                          HypercallExit: 1
+00:00:04.981824 NEM:                X64ApicInitSipiExitTrap: 1
+00:00:04.981830 NEM:              X64ApicWriteLint0ExitTrap: 1
+00:00:04.981836 NEM:              X64ApicWriteLint1ExitTrap: 1
+00:00:04.981841 NEM:                X64ApicWriteSvrExitTrap: 1
+00:00:04.981847 NEM:                 UnknownSynicConnection: 1
+00:00:04.981853 NEM:              RetargetUnknownVpciDevice: 1
+00:00:04.981859 NEM:                X64ApicWriteLdrExitTrap: 1
+00:00:04.981865 NEM:                X64ApicWriteDfrExitTrap: 1
+00:00:04.981871 NEM:                     GpaAccessFaultExit: 1
+00:00:04.981884 NEM: WHvCapabilityCodeFeatures             = 0x00000000000002ff
+00:00:04.981891 NEM:                           PartialUnmap: 1
+00:00:04.981897 NEM:                     LocalApicEmulation: 1
+00:00:04.981903 NEM:                                  Xsave: 1
+00:00:04.981909 NEM:                      DirtyPageTracking: 1
+00:00:04.981915 NEM:                     SpeculationControl: 1
+00:00:04.981921 NEM:                         ApicRemoteRead: 1
+00:00:04.981927 NEM:                            IdleSuspend: 1
+00:00:04.981933 NEM:                VirtualPciDeviceSupport: 1
+00:00:04.981939 NEM:                           IommuSupport: 0
+00:00:04.981945 NEM:                         VpHotAddRemove: 1
+00:00:04.981951 NEM: WHvCapabilityCodeExceptionExitBitmap  = 0x00000000000f7dfb
+00:00:04.981958 NEM: WHvCapabilityCodeX64MsrExitBitmap     = 0x000000000000003f
+00:00:04.981964 NEM:                          UnhandledMsrs: 1
+00:00:04.981970 NEM:                            TscMsrWrite: 1
+00:00:04.981976 NEM:                             TscMsrRead: 1
+00:00:04.981982 NEM:                       ApicBaseMsrWrite: 1
+00:00:04.981989 NEM:                      MiscEnableMsrRead: 1
+00:00:04.981995 NEM:              McUpdatePatchLevelMsrRead: 1
+00:00:04.982001 NEM: WHvCapabilityCodeGpaRangePopulateFlags= 0x00000003
+00:00:04.982007 NEM:                               Prefetch: 1
+00:00:04.982013 NEM:                        AvoidHardFaults: 1
+00:00:04.982037 NEM: WHvCapabilityCodeSchedulerFeatures    = 0x0000000000000000
+00:00:04.982046 NEM:                             CpuReserve: 0
+00:00:04.982052 NEM:                                 CpuCap: 0
+00:00:04.982058 NEM:                              CpuWeight: 0
+00:00:04.982064 NEM:                             CpuGroupId: 0
+00:00:04.982071 NEM:                             DisableSmt: 0
+00:00:04.982090 NEM: WHvCapabilityCodeProcessorVendor      = 1 - Intel
+00:00:04.982115 NEM: WHvCapabilityCodeProcessorFeatures    = 0x3e1bfbcfe7f7859f
+00:00:04.982127 NEM:                            Sse3Support: 1
+00:00:04.982135 NEM:                        LahfSahfSupport: 1
+00:00:04.982142 NEM:                           Ssse3Support: 1
+00:00:04.982148 NEM:                          Sse4_1Support: 1
+00:00:04.982155 NEM:                          Sse4_2Support: 1
+00:00:04.982160 NEM:                           Sse4aSupport: 0
+00:00:04.982167 NEM:                             XopSupport: 0
+00:00:04.982173 NEM:                          PopCntSupport: 1
+00:00:04.982179 NEM:                      Cmpxchg16bSupport: 1
+00:00:04.982185 NEM:                       Altmovcr8Support: 0
+00:00:04.982191 NEM:                           LzcntSupport: 1
+00:00:04.982197 NEM:                     MisAlignSseSupport: 0
+00:00:04.982202 NEM:                          MmxExtSupport: 0
+00:00:04.982208 NEM:                        Amd3DNowSupport: 0
+00:00:04.982214 NEM:                ExtendedAmd3DNowSupport: 0
+00:00:04.982220 NEM:                         Page1GbSupport: 1
+00:00:04.982226 NEM:                             AesSupport: 1
+00:00:04.982232 NEM:                       PclmulqdqSupport: 1
+00:00:04.982238 NEM:                            PcidSupport: 1
+00:00:04.982244 NEM:                            Fma4Support: 0
+00:00:04.982251 NEM:                            F16CSupport: 1
+00:00:04.982257 NEM:                          RdRandSupport: 1
+00:00:04.982263 NEM:                        RdWrFsGsSupport: 1
+00:00:04.982269 NEM:                            SmepSupport: 1
+00:00:04.982275 NEM:              EnhancedFastStringSupport: 1
+00:00:04.982281 NEM:                            Bmi1Support: 1
+00:00:04.982287 NEM:                            Bmi2Support: 1
+00:00:04.982292 NEM:                              Reserved1: 0
+00:00:04.982298 NEM:                           MovbeSupport: 1
+00:00:04.982304 NEM:                          Npiep1Support: 1
+00:00:04.982310 NEM:                   DepX87FPUSaveSupport: 1
+00:00:04.982316 NEM:                          RdSeedSupport: 1
+00:00:04.982322 NEM:                             AdxSupport: 1
+00:00:04.982329 NEM:                   IntelPrefetchSupport: 1
+00:00:04.982334 NEM:                            SmapSupport: 1
+00:00:04.982340 NEM:                             HleSupport: 0
+00:00:04.982346 NEM:                             RtmSupport: 0
+00:00:04.982353 NEM:                          RdtscpSupport: 1
+00:00:04.982359 NEM:                      ClflushoptSupport: 1
+00:00:04.982365 NEM:                            ClwbSupport: 1
+00:00:04.982371 NEM:                             ShaSupport: 1
+00:00:04.982377 NEM:                X87PointersSavedSupport: 0
+00:00:04.982383 NEM:                         InvpcidSupport: 1
+00:00:04.982389 NEM:                            IbrsSupport: 1
+00:00:04.982395 NEM:                           StibpSupport: 1
+00:00:04.982401 NEM:                            IbpbSupport: 1
+00:00:04.982406 NEM:                              Reserved2: 1
+00:00:04.982412 NEM:                            SsbdSupport: 1
+00:00:04.982418 NEM:                 FastShortRepMovSupport: 1
+00:00:04.982424 NEM:                              Reserved3: 0
+00:00:04.982430 NEM:                                 RdclNo: 1
+00:00:04.982436 NEM:                         IbrsAllSupport: 1
+00:00:04.982442 NEM:                              Reserved4: 0
+00:00:04.982448 NEM:                                  SsbNo: 0
+00:00:04.982455 NEM:                                 RsbANo: 0
+00:00:04.982466 NEM:                              Reserved5: 0
+00:00:04.982472 NEM:                           RdPidSupport: 1
+00:00:04.982479 NEM:                            UmipSupport: 1
+00:00:04.982485 NEM:                           MdsNoSupport: 1
+00:00:04.982491 NEM:                         MdClearSupport: 1
+00:00:04.982497 NEM:                           TaaNoSupport: 1
+00:00:04.982503 NEM:                         TsxCtrlSupport: 0
+00:00:04.982509 NEM:                              Reserved6: 0
+00:00:04.982522 NEM: WHvCapabilityCodeProcessorClFlushSize = 2^8
+00:00:04.982538 NEM: WHvCapabilityCodeProcessorXsaveFeatures= 0x000000004058381f
+00:00:04.982546 NEM:                           XsaveSupport: 1
+00:00:04.982552 NEM:                        XsaveoptSupport: 1
+00:00:04.982558 NEM:                             AvxSupport: 1
+00:00:04.982564 NEM:                            Avx2Support: 1
+00:00:04.982570 NEM:                             FmaSupport: 1
+00:00:04.982577 NEM:                             MpxSupport: 0
+00:00:04.982583 NEM:                          Avx512Support: 0
+00:00:04.982589 NEM:                        Avx512DQSupport: 0
+00:00:04.982595 NEM:                        Avx512BWSupport: 0
+00:00:04.982601 NEM:                        Avx512VLSupport: 0
+00:00:04.982608 NEM:                       XsaveCompSupport: 1
+00:00:04.982614 NEM:                 XsaveSupervisorSupport: 1
+00:00:04.982620 NEM:                            Xcr1Support: 1
+00:00:04.982626 NEM:                    Avx512BitalgSupport: 0
+00:00:04.982632 NEM:                      Avx512IfmaSupport: 0
+00:00:04.982638 NEM:                      Avx512VBmiSupport: 0
+00:00:04.982644 NEM:                     Avx512VBmi2Support: 0
+00:00:04.982649 NEM:                      Avx512VnniSupport: 0
+00:00:04.982656 NEM:                            GfniSupport: 1
+00:00:04.982662 NEM:                            VaesSupport: 1
+00:00:04.982668 NEM:                 Avx512VPopcntdqSupport: 0
+00:00:04.982674 NEM:                      VpclmulqdqSupport: 1
+00:00:04.982680 NEM:                      Avx512Bf16Support: 0
+00:00:04.982685 NEM:              Avx512Vp2IntersectSupport: 0
+00:00:04.982692 NEM:                      Avx512Fp16Support: 0
+00:00:04.982697 NEM:                             XfdSupport: 0
+00:00:04.982703 NEM:                         AmxTileSupport: 0
+00:00:04.982709 NEM:                         AmxBf16Support: 0
+00:00:04.982715 NEM:                         AmxInt8Support: 0
+00:00:04.982721 NEM:                         AvxVnniSupport: 1
+00:00:04.982747 NEM: WHvCapabilityCodeProcessorClockFrequency= 2 688 116 958
+00:00:04.982755 NEM: WHvCapabilityCodeInterruptClockFrequency= 200 000 000
+00:00:04.982762 NEM: WHvCapabilityCodeProcessorFeaturesBanks= 2 bank(s)
+00:00:04.982773 NEM: WHvCapabilityCodeProcessorFeaturesBanks[0]= 0x3e1bfbcfe7f7859f
+00:00:04.982780 NEM:                            Sse3Support: 1
+00:00:04.982786 NEM:                        LahfSahfSupport: 1
+00:00:04.982792 NEM:                           Ssse3Support: 1
+00:00:04.982798 NEM:                          Sse4_1Support: 1
+00:00:04.982804 NEM:                          Sse4_2Support: 1
+00:00:04.982810 NEM:                           Sse4aSupport: 0
+00:00:04.982816 NEM:                             XopSupport: 0
+00:00:04.982822 NEM:                          PopCntSupport: 1
+00:00:04.982828 NEM:                      Cmpxchg16bSupport: 1
+00:00:04.982834 NEM:                       Altmovcr8Support: 0
+00:00:04.982840 NEM:                           LzcntSupport: 1
+00:00:04.982846 NEM:                     MisAlignSseSupport: 0
+00:00:04.982952 NEM:                          MmxExtSupport: 0
+00:00:04.982997 NEM:                        Amd3DNowSupport: 0
+00:00:04.983058 NEM:                ExtendedAmd3DNowSupport: 0
+00:00:04.983074 NEM:                         Page1GbSupport: 1
+00:00:04.983081 NEM:                             AesSupport: 1
+00:00:04.983086 NEM:                       PclmulqdqSupport: 1
+00:00:04.983092 NEM:                            PcidSupport: 1
+00:00:04.983098 NEM:                            Fma4Support: 0
+00:00:04.983104 NEM:                            F16CSupport: 1
+00:00:04.983109 NEM:                          RdRandSupport: 1
+00:00:04.983115 NEM:                        RdWrFsGsSupport: 1
+00:00:04.983121 NEM:                            SmepSupport: 1
+00:00:04.983126 NEM:              EnhancedFastStringSupport: 1
+00:00:04.983132 NEM:                            Bmi1Support: 1
+00:00:04.983138 NEM:                            Bmi2Support: 1
+00:00:04.983143 NEM:                              Reserved1: 0
+00:00:04.983158 NEM:                           MovbeSupport: 1
+00:00:04.983167 NEM:                          Npiep1Support: 1
+00:00:04.983173 NEM:                   DepX87FPUSaveSupport: 1
+00:00:04.983179 NEM:                          RdSeedSupport: 1
+00:00:04.983185 NEM:                             AdxSupport: 1
+00:00:04.983225 NEM:                   IntelPrefetchSupport: 1
+00:00:04.983231 NEM:                            SmapSupport: 1
+00:00:04.983237 NEM:                             HleSupport: 0
+00:00:04.983243 NEM:                             RtmSupport: 0
+00:00:04.983248 NEM:                          RdtscpSupport: 1
+00:00:04.983254 NEM:                      ClflushoptSupport: 1
+00:00:04.983260 NEM:                            ClwbSupport: 1
+00:00:04.983266 NEM:                             ShaSupport: 1
+00:00:04.983272 NEM:                X87PointersSavedSupport: 0
+00:00:04.983278 NEM:                         InvpcidSupport: 1
+00:00:04.983283 NEM:                            IbrsSupport: 1
+00:00:04.983289 NEM:                           StibpSupport: 1
+00:00:04.983295 NEM:                            IbpbSupport: 1
+00:00:04.983302 NEM:                              Reserved2: 1
+00:00:04.983308 NEM:                            SsbdSupport: 1
+00:00:04.983313 NEM:                 FastShortRepMovSupport: 1
+00:00:04.983319 NEM:                              Reserved3: 0
+00:00:04.983324 NEM:                                 RdclNo: 1
+00:00:04.983330 NEM:                         IbrsAllSupport: 1
+00:00:04.983336 NEM:                              Reserved4: 0
+00:00:04.983342 NEM:                                  SsbNo: 0
+00:00:04.983348 NEM:                                 RsbANo: 0
+00:00:04.983355 NEM:                              Reserved5: 0
+00:00:04.983361 NEM:                           RdPidSupport: 1
+00:00:04.983383 NEM:                            UmipSupport: 1
+00:00:04.983389 NEM:                           MdsNoSupport: 1
+00:00:04.983395 NEM:                         MdClearSupport: 1
+00:00:04.983401 NEM:                           TaaNoSupport: 1
+00:00:04.983406 NEM:                         TsxCtrlSupport: 0
+00:00:04.983412 NEM:                              Reserved6: 0
+00:00:04.983418 NEM: WHvCapabilityCodeProcessorFeaturesBanks[1]= 0x0001000f1e9777e3
+00:00:04.983426 NEM:                    ACountMCountSupport: 1
+00:00:04.983432 NEM:                    TscInvariantSupport: 1
+00:00:04.983438 NEM:                          ClZeroSupport: 0
+00:00:04.983444 NEM:                           RdpruSupport: 0
+00:00:04.983449 NEM:                              Reserved2: 2
+00:00:04.983455 NEM:                      NestedVirtSupport: 1
+00:00:04.983461 NEM:                            PsfdSupport: 1
+00:00:04.983466 NEM:                           CetSsSupport: 1
+00:00:04.983472 NEM:                          CetIbtSupport: 1
+00:00:04.983478 NEM:              VmxExceptionInjectSupport: 1
+00:00:04.983483 NEM:                              Reserved4: 0
+00:00:04.983489 NEM:                    UmwaitTpauseSupport: 1
+00:00:04.983494 NEM:                         MovdiriSupport: 1
+00:00:04.983500 NEM:                       Movdir64bSupport: 1
+00:00:04.983506 NEM:                        CldemoteSupport: 0
+00:00:04.983511 NEM:                       SerializeSupport: 1
+00:00:04.983517 NEM:                  TscDeadlineTmrSupport: 1
+00:00:04.983523 NEM:                       TscAdjustSupport: 1
+00:00:04.983528 NEM:                            FZLRepMovsb: 0
+00:00:04.983534 NEM:                             FSRepStosb: 1
+00:00:04.983540 NEM:                             FSRepCmpsb: 0
+00:00:04.983545 NEM:                Unknown bank 1 features: 0x1000f1e800000
+00:00:04.983557 NEM: WHvCapabilityCodeProcessorFrequencyCap= 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00:00:04.983565 NEM:                            IsSupported: 0
+00:00:04.983571 NEM:                               Reserved: 0
+00:00:04.983578 NEM:                    HighestFrequencyMhz: 0
+00:00:04.983584 NEM:                    NominalFrequencyMhz: 0
+00:00:04.983592 NEM:                     LowestFrequencyMhz: 0
+00:00:04.983599 NEM:                       FrequencyStepMhz: 0
+00:00:04.983626 NEM: WHvCapabilityCodeSyntheticProcessorFeaturesBanks= 1 bank(s)
+00:00:04.983633 NEM: WHvCapabilityCodeSyntheticProcessorFeaturesBanks[0]= 0x0000006fff448fff
+00:00:04.983639 NEM:                      HypervisorPresent: 1
+00:00:04.983645 NEM:                                    Hv1: 1
+00:00:04.983651 NEM:                     AccessVpRunTimeReg: 1
+00:00:04.983656 NEM:        AccessPartitionReferenceCounter: 1
+00:00:04.983661 NEM:                        AccessSynicRegs: 1
+00:00:04.983667 NEM:               AccessSyntheticTimerRegs: 1
+00:00:04.983680 NEM:                     AccessIntrCtrlRegs: 1
+00:00:04.983685 NEM:                    AccessHypercallRegs: 1
+00:00:04.983691 NEM:                          AccessVpIndex: 1
+00:00:04.983696 NEM:            AccessPartitionReferenceTsc: 1
+00:00:04.983702 NEM:                     AccessGuestIdleReg: 1
+00:00:04.983708 NEM:                    AccessFrequencyRegs: 1
+00:00:04.983713 NEM:                            ReservedZ12: 0
+00:00:04.983719 NEM:                            ReservedZ13: 0
+00:00:04.983725 NEM:                            ReservedZ14: 0
+00:00:04.983731 NEM:   EnableExtendedGvaRangesForFlushVirtualAddressList: 1
+00:00:04.983736 NEM:                            ReservedZ16: 0
+00:00:04.983742 NEM:                            ReservedZ17: 0
+00:00:04.983747 NEM:                    FastHypercallOutput: 1
+00:00:04.983753 NEM:                            ReservedZ19: 0
+00:00:04.983758 NEM:                            ReservedZ20: 0
+00:00:04.983764 NEM:                            ReservedZ21: 0
+00:00:04.983770 NEM:                  DirectSyntheticTimers: 1
+00:00:04.983775 NEM:                            ReservedZ23: 0
+00:00:04.983781 NEM:                 ExtendedProcessorMasks: 1
+00:00:04.983786 NEM:                      TbFlushHypercalls: 1
+00:00:04.983792 NEM:                    SyntheticClusterIpi: 1
+00:00:04.983797 NEM:                     NotifyLongSpinWait: 1
+00:00:04.983803 NEM:                      QueryNumaDistance: 1
+00:00:04.983809 NEM:                           SignalEvents: 1
+00:00:04.983814 NEM:                RetargetDeviceInterrupt: 1
+00:00:04.983827 NEM: WHvCapabilityCodeProcessorPerfmonFeatures= 0x0000000000000000
+00:00:04.983835 NEM:                             PmuSupport: 0
+00:00:04.983840 NEM:                             LbrSupport: 0
+00:00:04.983853 NEM: WHvCapabilityCodePhysicalAddressWidth = 46
+00:00:04.983867 NEM: WHvCapabilityCodeVmxBasic             = 0x01d8100000000001
+00:00:04.983880 NEM: WHvCapabilityCodeVmxPinbasedCtls      = 0x0000003f00000016
+00:00:04.983893 NEM: WHvCapabilityCodeVmxProcbasedCtls     = 0xf7f9fffe2401e5f2
+00:00:04.983905 NEM: WHvCapabilityCodeVmxExitCtls          = 0x143fffff00036fff
+00:00:04.983917 NEM: WHvCapabilityCodeVmxEntryCtls         = 0x0030f3ff000011ff
+00:00:04.983930 NEM: WHvCapabilityCodeVmxMisc              = 0x0000000000000060
+00:00:04.983942 NEM: WHvCapabilityCodeVmxCr0Fixed0         = 0x0000000080000021
+00:00:04.983954 NEM: WHvCapabilityCodeVmxCr0Fixed1         = 0x00000000ffffffff
+00:00:04.983966 

@@ -1,0 +1,4 @@
+Alpine official x86_64 ISO SHA-256 898a1dbca84095f8d154feb34c190d2e7d0c158057bf4013b41b666212d57352
+Created new private 4 GiB qcow2 for 177d523837754ecf81595eb2ba51b52c with Bios, 2 vCPUs, 768 MiB RAM and no NIC
+optical boot running PID 54736
+Confirmed distribution version and blank virtual disk from the guest.

@@ -1,0 +1,56 @@
+name: Bug report
+description: Report something that does not work as documented.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Do **not** include VM disk contents, passwords, tokens or unredacted personal paths. Security issues belong in the Security tab, not here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start SandVisor with ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SandVisor version or commit
+      placeholder: v0.1.0 or commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Host and guest environment
+      description: Windows version/build, CPU, RAM, free disk, WHPX availability, QEMU version, guest OS and kernel, adapter and firmware selected.
+      placeholder: Windows 11 26H1 ..., Core Ultra 5 125U, 16 GB RAM, WHPX available, QEMU 11.2.0, Alpine 3.25 kernel 7.3.9-0-virt, QXL 128 MiB, BIOS
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: Relevant lines from the engine log, serial output or `results.txt`. Remove sensitive content first.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed passwords, tokens, personal paths and sensitive guest data from anything I pasted.
+          required: true

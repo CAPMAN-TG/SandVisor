@@ -1,0 +1,5 @@
+Oracle VirtualBox Headless Interface 7.2.24
+Copyright (C) 2008-2026 Oracle and/or its affiliates
+
+Invalid machine name or UUID!
+

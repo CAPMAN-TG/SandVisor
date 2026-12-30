@@ -1,0 +1,15 @@
+
+ISOLINUX 6.04 6.04-pre1  Copyright (C) 1994-2015 H. Peter Anvin et al
+SV INIT
+SV PCI vendor=1b36 device=0100 bar0=67108864 bar1=33554432 bar2=8192 bar4=134217728
+SV READY uptime_ms=3764.46 kernel=7.3.9-0-virt total_kib=349140 available_kib=257872 cpus=1
+SV interactive
+SV INSTALL starting
+1+0 records in
+1+0 records out
+512 bytes (512B) copied, 0.010779 seconds, 46.4KB/s
+SV INSTALL complete
+SV ROOT label=SVROOT disk=/dev/sda3
+amber
+SV SYNC
+[   14.787216] reboot: Power down

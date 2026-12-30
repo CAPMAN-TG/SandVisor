@@ -1,0 +1,4 @@
+Starting virtual machine: 10%...20%...30%...40%...50%...60%...70%...80%...90%...100%
+Oracle VirtualBox Headless Interface 7.2.24
+Copyright (C) 2008-2026 Oracle and/or its affiliates
+

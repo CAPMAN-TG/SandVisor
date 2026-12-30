@@ -1,0 +1,79 @@
+#!/bin/sh
+# SandVisor test init. All writable files are in guest RAM.
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin HOME=/root TERM=linux
+bb=/usr/bin/busybox
+$bb mount -t proc proc /proc
+$bb mount -t sysfs sysfs /sys
+$bb mount -t devtmpfs devtmpfs /dev
+$bb mkdir -p /run /root /tmp /dev/pts
+$bb mount -t devpts devpts /dev/pts
+$bb --install -s /bin 2>/dev/null
+exec </dev/console >/dev/console 2>&1
+echo "SV INIT"
+$bb hostname sandvisor
+$bb echo 1 > /proc/sys/kernel/printk
+$bb ln -sf /bin/kmod /sv/insmod
+/sv/insmod /sv/sd_mod.ko
+/svlab identify
+mode=$(/svlab mode)
+status=0
+if [ "$mode" = probe ]; then /svlab probe || status=1; fi
+while read -r module; do
+    [ "$module" = /sv/sd_mod.ko ] && continue
+    /sv/insmod "$module" || echo "SV module_error=$module"
+done < /sv/modules
+/svlab ready
+if [ "$mode" = bench ] || [ "$mode" = probe ] || [ "$mode" = surfaces ]; then
+    if [ "$mode" = probe ]; then /svlab draw || status=1
+    else /svlab "$mode" || status=1
+    fi
+    echo "SV COMPLETE rc=$status"
+    $bb sync
+    $bb sleep 2
+    $bb poweroff -f
+fi
+echo "SV interactive"
+token=/sys/firmware/qemu_fw_cfg/by_name/opt/sandvisor/lab/raw
+if [ -b /dev/sda3 ] && [ -f "$token" ]; then
+    vm=$($bb cat "$token" | $bb tr -d '\000')
+    part=/dev/sda3
+    start=$($bb cat /sys/block/sda/sda3/start)
+    # Only the matching fresh lab image has this 40-byte token and partition layout.
+    if [ "$start" = 131072 ] && [ "$($bb echo -n "$vm" | $bb wc -c)" = 32 ] &&
+       [ "$($bb dd if="$part" bs=40 count=1 2>/dev/null)" = "SVNEW01:$vm" ]; then
+        echo "SV INSTALL starting"
+        if $bb dd if=/dev/zero of="$part" bs=512 count=1 conv=fsync &&
+           /sv/mke2fs -q -F -t ext4 -L SVROOT -m 0 "$part" &&
+           $bb mount -t ext4 "$part" /newroot &&
+           $bb tar -xzf /sv/alpine.tgz -C /newroot &&
+           $bb cp /sv/lab-init /newroot/sbin/sv-init &&
+           $bb cp /svlab /newroot/svlab; then
+            echo "SV INSTALL complete"
+            $bb sync
+        else
+            echo "SV INSTALL failed"
+            $bb poweroff -f
+        fi
+    elif [ "$start" = 131072 ]; then
+        $bb mount -t ext4 "$part" /newroot
+    fi
+    if [ -x /newroot/sbin/sv-init ]; then
+        for part in dev sys proc; do $bb mount --move /$part /newroot/$part; done
+        exec $bb switch_root /newroot /sbin/sv-init
+    fi
+    echo 'SV ROOT unavailable, continuing in RAM'
+fi
+echo 'root:x:0:0:root:/root:/bin/sh' >/etc/passwd
+export PS1='sandvisor:\w # '
+while true; do
+    {
+        printf '\033[2J\033[H\033[1;36mSandVisor    /    Linux lab\033[0m\n\n'
+        echo 'Alpine Linux 3.25.1  |  x86_64  |  Offline RAM session'
+        echo 'Run uname -a, free -m, df -h, /svlab ready or /svlab draw.'
+        echo 'Changes in this shell reset at power off. Type exit to shut down.'
+        echo
+    } > /dev/tty1
+    $bb setsid /bin/sh -c 'exec /bin/sh -i </dev/tty1 >/dev/tty1 2>&1'
+    $bb poweroff -f
+    $bb sleep 1
+done

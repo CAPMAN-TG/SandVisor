@@ -1,0 +1,41 @@
+C:\Users\user\LAPTOP-PROJECTS\SandVisor\evidence\windows-20261230-030451
+PASS  rejected blank VM name   Use a name with 1–64 printable characters.
+PASS  rejected zero CPUs   Choose 1 to 14 virtual CPUs.
+PASS  rejected invalid disk capacity   Choose a disk size of 1–2048 GiB.
+PASS  rejected non-aligned RAM   Choose 256–131072 MiB of RAM in 64 MiB steps.
+PASS  rejected oversize VGA framebuffer   Choose a supported graphics allocation. Standard VGA supports up to 512 MiB.
+PASS  rejected relative ISO   Choose a local ISO file using its full Windows path.
+PASS  rejected absent boot ISO   Attach an ISO or boot from the virtual disk.
+PASS  rejected network path   Choose a local ISO file using its full Windows path.
+PASS  new 1 GiB image is dynamic
+PASS  private UEFI store
+PASS  rejected concurrent stale config   This VM changed in a different session. Refresh the library.
+PASS  independent firmware restore
+PASS  rejected disk shrink   Shrinking a disk could lose files. Choose the current capacity or larger.
+PASS  rejected nonzero backing offset before qemu-img   Expected a standalone SandVisor qcow2 disk.
+Frame landing  1176 x 759  28356 bytes
+Frame create  648 x 743  45823 bytes
+PASS  desktop preset
+PASS  desktop graphics setting
+PASS  VGA limit enforced in interface
+PASS  six QXL allocation tiers
+Frame custom-iso  648 x 743  50859 bytes
+PASS  laptop preset
+PASS  invalid entry flagged inline
+PASS  test library starts empty
+PASS  machine in Windows library
+PASS  VM protected while running
+PASS  rejected live disk clone   This machine is busy. Shut it down or finish the other operation first.
+PASS  live WPF framebuffer
+Frame console  1176 x 759  56010 bytes
+PASS  fullscreen console
+PASS  exit fullscreen
+PASS  pause and resume
+Frame telemetry  1176 x 759  66147 bytes
+Frame live  1176 x 759  65455 bytes
+PASS  guest completed shutdown
+PASS  telemetry persistence
+Frame snapshots  1176 x 759  50010 bytes
+Frame overview  1176 x 759  78210 bytes
+PASS  test VM retired
+COMPLETE

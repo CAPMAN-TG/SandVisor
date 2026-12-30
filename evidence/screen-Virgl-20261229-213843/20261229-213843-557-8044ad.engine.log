@@ -1,0 +1,8 @@
+﻿C:\Users\user\LAPTOP-PROJECTS\SandVisor\runtime\qemu\qemu-system-x86_64.exe: warning: Ignoring request for interrupt vector 0
+virtio_gpu_virgl_process_cmd: ctrl 0x103, error 0x1203
+virtio_gpu_virgl_process_cmd: ctrl 0x103, error 0x1203
+virtio_gpu_virgl_process_cmd: ctrl 0x103, error 0x1203
+virtio_gpu_virgl_process_cmd: ctrl 0x103, error 0x1203
+virtio_gpu_virgl_process_cmd: ctrl 0x103, error 0x1203
+virtio_gpu_virgl_process_cmd: ctrl 0x103, error 0x1203
+C:\Users\user\LAPTOP-PROJECTS\SandVisor\runtime\qemu\qemu-system-x86_64.exe: warning: GLib: WaitForMultipleObjectsEx failed: The handle is invalid.

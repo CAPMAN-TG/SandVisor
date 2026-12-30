@@ -1,0 +1,17 @@
+Created a558ea770b344c22bfd29e908c69ab6c    C:\Users\user\LAPTOP-PROJECTS\SandVisor\evidence\lifecycle-20261229-165843
+QEMU 11.2.0 PID 12588 C:\Users\user\LAPTOP-PROJECTS\SandVisor\machines\a558ea770b344c22bfd29e908c69ab6c\logs\20261229-165844-745-a134d5.serial.log
+RFB 1024x768 frame 398 resize protocol True
+Paused and resumed
+Mode after 800x600 hint 1024x768
+Boot 1 guest confirmed amber with 501 updates
+{"Seconds":23.2739061,"CpuPercent":5.14290912456311,"Resident":278654976,"Private":931774464,"DiskRead":30745088,"DiskWrite":43261952,"HostAvailable":1591,"CommitFree":5547,"Threads":32,"State":"running"}
+Saved original disk
+QEMU 11.2.0 PID 46568 C:\Users\user\LAPTOP-PROJECTS\SandVisor\machines\a558ea770b344c22bfd29e908c69ab6c\logs\20261229-165909-771-ab6356.serial.log
+RFB 1024x768 frame 405 resize protocol True
+Boot 2 guest confirmed blue with 490 updates
+{"Seconds":17.0213202,"CpuPercent":9.592748863275599,"Resident":276393984,"Private":1047756800,"DiskRead":31793664,"DiskWrite":8192,"HostAvailable":1592,"CommitFree":5445,"Threads":18,"State":"running"}
+QEMU 11.2.0 PID 2448 C:\Users\user\LAPTOP-PROJECTS\SandVisor\machines\a558ea770b344c22bfd29e908c69ab6c\logs\20261229-165927-768-e5e0d3.serial.log
+RFB 1024x768 frame 472 resize protocol True
+Boot 3 guest confirmed amber with 523 updates
+{"Seconds":17.9485304,"CpuPercent":9.663047399134138,"Resident":277356544,"Private":912932864,"DiskRead":31773184,"DiskWrite":4096,"HostAvailable":1521,"CommitFree":5509,"Threads":18,"State":"running"}
+Restored disk contents, settings, reversible removal and recovery verified.
